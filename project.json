@@ -1,0 +1,16 @@
+{
+  "name": "日语课堂-50音导学课",
+  "description": "",
+  "version": "0.0.8",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/KADVsJ1Oedp9UvMehRpVZ.svg"
+}
