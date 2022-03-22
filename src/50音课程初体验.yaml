@@ -1,0 +1,27 @@
+$schema: Dialog
+
+对话:
+  标题: 日语课堂-50音导学课
+
+  人物列表:
+    - 姓名: 若木娘  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 我  #第二个人物昵称
+      方向: right   #定位该人物为右侧弹出
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+                  #图片可以通过上方工具栏的图片功能上传
+
+  内容:
+    #- 内嵌:
+    #    链接: https://o-oo.net.cn/kanjisvg/03042.svg
+      
+    #- 内嵌:
+    #    链接: https://o-oo.net.cn/japanese-write/%E3%81%82%E5%AE%89/
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 大家好！我是若木娘~欢迎来到若木AI交互课程！（每点击屏幕下方enter键，课程就会弹出新的一句） #对话格式
+        - 今天，让我来带大家学习50音
+        - 不知道你学50音正面临什么困难呢？
