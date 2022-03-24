@@ -1,0 +1,79 @@
+$schema: Dialog
+
+对话:
+  标题: 「课灵工程师」课程介绍
+  
+      
+  人物列表:
+    - 姓名: 课小灵
+      地址: https://static.cleword.cn/uploads/488d04a9/U7XG0nrjLwzqTqoFW8oor.webp.png
+    - 姓名: 毛毛
+      地址: https://static.cleword.cn/uploads/488d04a9/niHPlTiFrOxFXXFxUYZwy.webp.png
+
+
+    - 姓名: 大乾
+      方向: right
+      地址: https://static.cleword.cn/uploads/488d04a9/mCRdHVPgehyGSt_AZDJBE.webp.png
+
+    - 姓名: 瑞秋
+      方向: right
+      地址: https://static.cleword.cn/uploads/488d04a9/w-9PnHkfFVgkqP1ejA-50.webp.png
+
+
+  
+  内容:
+    
+    - 发言:
+        谁: 课小灵
+        说:
+          - 大家好，欢迎来到课灵工程师的培训~
+          - 我是你的课程助教课小灵，接下来几天的学习将由我陪伴大家一起，有什么问题都可以随时问我哦。
+    - 单选:
+        选项:
+          - 你好呀~
+        提问方头像: https://static.cleword.cn/uploads/488d04a9/k9RwFI20LYiPpkX0UAknu.webp.png
+    - 发言:
+        谁: 课小灵
+        说:
+          - 接下来我将带领大家了解本次培训的具体内容，还有两名小伙伴和我一起，我们来看看都是谁吧。
+    - 旁白: 点击头像查看人物介绍
+    - 人物简介:
+              
+        - 链接: https://static.cleword.cn/uploads/488d04a9/mCRdHVPgehyGSt_AZDJBE.webp.png
+          姓名: 大乾
+          标题: 在校大学生
+          简介: 性格活泼
+          详情: |
+              课程设计小白，对交互式课程感兴趣，想要了解这个平台。
+              
+    
+        - 链接: https://static.cleword.cn/uploads/488d04a9/w-9PnHkfFVgkqP1ejA-50.webp.png
+          姓名: 瑞秋
+          标题: 课程设计师
+          简介: 性格内敛稳重
+          详情: |
+              多年在线教育经验，想学习下新的课程设计经验提升自己。
+    - 发言:
+        谁: 大乾
+        说:
+          - 大家好，我是大乾，大学僧一枚~
+          - 现在智能交互的概念很火呀，像B站那种互动视频很有意思，我也来看看这种交互式课程是怎么创作出来的。
+    - 发言:
+        谁: 瑞秋
+        说:
+          - 我是瑞秋，我也是来取经的。
+          - 我之前也做过不少在线课程，可是在互动上有一定的局限性，想来看看有没有什么好的方法可以提升。
+    - 发言:
+        谁: 课小灵
+        说:
+          - 那大家就来对了，课程里不仅会告诉大家现在很火的交互式智能AI课是什么，还会手把手教你制作出一门交互式课程哦~
+    - 单选:
+        选项:
+          - 那这和课灵工程师有什么关系呀？
+        提问方头像: https://static.cleword.cn/uploads/488d04a9/k9RwFI20LYiPpkX0UAknu.webp.png
+    
+    - 发言:
+        谁: 课小灵
+        说:
+          - 别急，我们接着往下看~
+    - 调用: 02主课堂
