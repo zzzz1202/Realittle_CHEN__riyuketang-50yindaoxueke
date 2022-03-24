@@ -10,17 +10,15 @@ $schema: Slideshow
     
     
 
-        
-
-      - 图文:
-          文本: |
-            ###欢迎来到
-            ###日语50音课程~
+      - 文本: |
+            ##欢迎来到
+            ##日语50音课程
            
             
             <点击屏幕可进入下一页>
 
-          图片: https://static.cleword.cn/uploads/488d04a9/k0oXQlEAcjfs0fjUt9TYC.webp.png
+            <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="500px" height="500px" align="center">
+
 
           
           
