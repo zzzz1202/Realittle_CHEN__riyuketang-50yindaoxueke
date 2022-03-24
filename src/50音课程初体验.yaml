@@ -1,7 +1,12 @@
 $schema: Dialog
 
 对话:
-  标题: 日语课堂-50音导学课
+  标题: 日语课堂-50音-「あ」行
+  大纲列表:
+    - 标题: 1. 假名「あ」
+      等级: 1
+    - 标题: 2.「あ」行测试
+      等级: 1
 
   人物列表:
     - 姓名: 若木娘  #第一个人物昵称
@@ -13,15 +18,235 @@ $schema: Dialog
                   #图片可以通过上方工具栏的图片功能上传
 
   内容:
-    #- 内嵌:
-    #    链接: https://o-oo.net.cn/kanjisvg/03042.svg
-      
-    #- 内嵌:
-    #    链接: https://o-oo.net.cn/japanese-write/%E3%81%82%E5%AE%89/
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        - hi, 我是若木娘。咱们又见面了~ 
+        - 今天，我们来学习「あ」行假名。
+        - 本节微课时间：2 min
 
     - 发言:
-        谁: 若木娘  
+        谁: 我  #人物一定要对应上方人物列表中的人物
         说:
-        - 大家好！我是若木娘~欢迎来到若木AI交互课程！（每点击屏幕下方enter键，课程就会弹出新的一句） #对话格式
-        - 今天，让我来带大家学习50音
-        - 不知道你学50音正面临什么困难呢？
+        - 我准备好了~我准备好了~
+
+    - 大纲:
+        标题: 1. 假名「あ」
+        等级: 1
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - |
+          好，在介绍第一个假名之前，我想给你听一段日语，想必你非常熟悉~
+          <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86&salt=1647949052990&sign=45F15FC28CC726197AFF186FB9343B1D&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/>
+  
+    - 发言:
+        谁: 我
+        说:
+          - 我听过！【阿里嘎都】不就是【谢谢】的意思嘛！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - |
+            嘿嘿，看来日剧没有少看嘛~这句话在日文写就是【<ruby><rb>ありがとう</rb><rt>a ri ga to u</rt></ruby>】
+
+          - |
+            - 这5个假名中的首个假名，也是我们今天要教的的第一个假名【あ】。它的笔顺如图所示：
+            <video src="https://gahoh.marinebat.com/movie/hiragana/a.mp4" controls autoplay/>
+          - |
+            <img src="https://riyutool.com/kanjisvg/03042.svg" height="200" width="200">
+            - 这个假名读作【a】，由汉字【安】演变而来。所以，我们可以用【安】这个汉字来记它。
+            <img src="https://riyutool.com/kanjisvg/05b89.svg" height="200" width="200">
+
+          - |
+            - 假名【あ】还有对应的片假名【ア】，它的笔顺如图所示：
+            <video src="https://gahoh.marinebat.com/movie/katakana/ak.mp4" controls autoplay/>
+          - |
+            <img src="https://riyutool.com/kanjisvg/030a2.svg" height="200" width="200">
+            - 这个假名读作【a】，由汉字【阿】演变而来。所以，我们可以用【阿】这个汉字来记它。
+            <img src="https://riyutool.com/kanjisvg/0963f.svg" height="200" width="200">
+
+          - 除此以外，【安】的音读为【あん】（即罗马音[an]），含有该假名。
+
+    - 发言:
+        谁: 我
+        说:
+          - 我想起来了，【ん】好像是跟汉语的那个鼻音很像来着……
+
+    - 发言:
+        谁: 若木娘
+        说: 
+          - 看来记忆力不差嘛！顺便复习一下，【ん】在日语里面就叫做拨音，单独占一个音节~
+          - 回到假名【あ】——我们在记忆这个假名时，也可以通过使用源汉字组词，来记忆这个假名：
+          - |
+            - ***假名标注***
+            <div>
+            <ruby><rb>安心</rb><rt><strong>あん</strong>しん</rt></ruby>
+            </div>
+            <div>
+            <ruby><rb>不安</rb><rt>ふ<strong>あん</strong></rt></ruby></div>
+            <div>
+            <ruby><rb>国連</rb><rt>こくれん</rt></ruby>
+            <ruby><rb>安保理</rb><rt><strong>あん</strong>ぽり</rt></ruby>
+            </div>
+
+          - |
+            - ***罗马音标注***
+            <div class="line"><span class="morpheme"><ruby>安心<rp>[</rp><rt><strong>an</strong> shin</rt><rp>]</rp></ruby></span></div>
+            <div class="line"><span class="morpheme"><ruby>不安<rp>[</rp><rt>hu <strong>an</strong></rt><rp>]</rp></ruby></span></div>
+            <div><span class="morpheme"><ruby>安保理<rp>[</rp><rt><strong>an</strong> po ri</rt><rp>]</rp></ruby></span></div>
+
+          - |
+            - （假名、罗马音标注，音频）
+            - ***为了更好的效果，请使用电脑端学习***
+            - ***若使用手机端，推荐打开横屏模式***
+
+            <table>
+            <tr>
+                <td><strong>假名标注</strong></td>
+                <td><strong>罗马音标注</strong></td>
+                <td><strong>中文含义</strong></td>
+                <td align="center"><strong>音频</strong></td>
+            </tr>
+                <tr>
+                    <td><ruby><rb>安心</rb><rt><strong>あん</strong>しん</rt></ruby></td>
+                    <td><ruby>安心<rp>[</rp><rt><strong>an</strong> shin</rt><rp>]</rp></ruby></td>
+                    <td>安心</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%81%82%E3%82%93%E3%81%97%E3%82%93&salt=1647942691726&sign=25E8112190150577B6F989D8F6369214&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+                </tr>
+                <tr>
+                    <td><ruby><rb>不安</rb><rt>ふ<strong>あん</strong></rt></ruby></td>
+                    <td><ruby>不安<rp>[</rp><rt>hu <strong>an</strong></rt><rp>]</rp></ruby></td>
+                    <td>不安</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%81%B5%E3%81%82%E3%82%93&salt=1647942840668&sign=E15886BCF2976EDD7EB4FA8CCFFAD3F3&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+                </tr>
+                <tr>
+                    <td><ruby><rb>安保理</rb><rt><strong>あん</strong>ぽり</rt></ruby></td>
+                    <td><ruby>安保理<rp>[</rp><rt><strong>an</strong> po ri</rt><rp>]</rp></ruby></td>
+                    <td>联合国安理会</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%81%82%E3%82%93%E3%81%BD%E3%82%8A&salt=1647942972461&sign=47E96AF85B44ADDC69002310736F1C10&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+                </tr>
+            </table>
+
+    - 发言:
+        谁: 我  #人物一定要对应上方人物列表中的人物
+        说:
+        - 那么，是不是还有一些词以【あ】开头，但写法不一定含有汉字【安】呀？
+            
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        - 是呀，比如：
+        - |
+          - （假名、罗马音标注，音频）
+          - ***为了更好的效果，请使用电脑端学习***
+          - ***若使用手机端，推荐打开横屏模式***           
+
+            <table>
+              <tr>
+                <td><strong>假名标注</strong></td>
+                <td><strong>罗马音标注</strong></td>
+                <td><strong>中文含义</strong></td>
+                <td align="center"><strong>音频</strong></td>
+              </tr>
+                <tr>
+                    <td style="font-size:20px"><div><ruby><rb>雨</rb><rt><strong style="color:red">あ</strong>め</rt></ruby>が<ruby><rb>降</rb><rt>ふ</rt></ruby>りました</div></td>
+                    <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby>雨<rp>[</rp><rt><strong style="color:red">a</strong>me</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>が<rp>[</rp><rt>ga</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>降<rp>[</rp><rt>hu</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>り<rp>[</rp><rt>ri</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>まし<rp>[</rp><rt>ma shi</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>た<rp>[</rp><rt>ta</rt><rp>]</rp></ruby></span></div></td>
+                    <td>下雨了</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E9%9B%A8%E3%81%8C%E9%99%8D%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F&salt=1647945007614&sign=B6D85AC02A99CBABD02C4F4188469291&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+                </tr>
+
+                <tr>
+                    <td style="font-size:20px"><ruby><rb>赤</rb><rt><strong style="color:red">あ</strong>か</rt></ruby>い</td>
+                    <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby>赤<rp>[</rp><rt><strong style="color:red">a</strong> ka</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>い<rp>[</rp><rt>i</rt><rp>]</rp></ruby></span></div></td>
+                    <td>红色的</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E8%B5%A4%E3%81%84&salt=1647945185234&sign=DA247A63064EC97A6E20D2C28988325A&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+            </tr>
+
+            <tr>
+                    <td style="font-size:20px"><ruby><rb>明日</rb><rt><strong style="color:red">あ</strong>した</rt></ruby></td>
+                    <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby>明日<rp>[</rp><rt><strong style="color:red">a</strong> shi ta</rt><rp>]</rp></ruby></span></div></td>
+                    <td>明天</td>
+                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%81%82%E3%81%97%E3%81%9F&salt=1647945734353&sign=2ED34C8B391058A4E61A6189DCC33402&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+            </tr>
+
+            <tr>
+                <td style="font-size:20px"><div><ruby><rb>ice</rb><rt><strong style="color:red">ア</strong>イス</rt></ruby><ruby><rb>cream</rb><rt>クリーム</rt></ruby></div></td>
+
+                <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby><strong style="color:red">ア</strong>イス<rp>[</rp><rt><strong style="color:red">a</strong> i su</rt><rp>]</rp></ruby></span>
+                <span class="morpheme"><ruby>クリーム<rp>[</rp><rt>ku ri- mu</rt><rp>]</rp></ruby></span>
+                </div>
+                </td>
+
+                <td>雪糕</td>
+                <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0&salt=1647946217829&sign=AAB31EEFCF9BCB977637729E974C30EB&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+            </tr>
+
+            <tr>
+                <td style="font-size:20px"><div>エ<strong style="color:red">ア</strong>コン</div></td>
+
+                <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby>エ<strong style="color:red">ア</strong><rp>[</rp><rt>e <strong style="color:red">a</strong></rt><rp>]</rp></ruby></span>
+                <span class="morpheme"><ruby>コン<rp>[</rp><rt>ko n</rt><rp>]</rp></ruby></span>
+                </div>
+                </td>
+                
+                <td>空调</td>
+                <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3&salt=1647947294615&sign=D274F2487DA889961BB7BDA46DC5E0D2&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
+            </tr>
+            </table>
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 通过这些汉字，我们也可以更加清楚地记住这个假名
+          - 同学现在是否记住了假名【あ】呢？
+
+    - 单选:
+        选项:
+          - 记住了！
+          - 还没有。。。
+    
+    - 匹配:
+      - 模式: 记住了！
+        内容:
+        - 发言:
+            谁: 若木娘
+            说:
+            - 好的不错！俺为你感到自豪~
+    
+      - 模式: 还没有。。。
+        内容:
+        - 发言:
+            谁: 若木娘
+            说:
+            - emm好吧，没记住也没关系。多写多练必能记住！
+            - 回去我们再调调课程，争取让你更容易看懂
+
+    - 引用:
+        文本: 本卡片仅模拟单个假名的教学，接下来将模拟该行假名的测试——
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 至此，这一行的假名你已经全部学完，是时候检验你的学习成果了
+    - 大纲:
+        标题: 2.「あ」行测试
+        等级: 1
+        
+    - 卡片:
+        必读: 是
+        路径: 测试
+        标题: 50音「あ」行测试
+        描述: 点击卡片，测测你的50音水平
+        姓名: 若木娘
+
+    #注意各个层级的缩进关系哦！
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        - 体验结束，点击enter以返回导学课界面
+         
+    - 撒花: 
+
