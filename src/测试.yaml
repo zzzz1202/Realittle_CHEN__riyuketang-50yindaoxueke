@@ -1,0 +1,111 @@
+$schema: Dialog
+
+对话:
+  标题: 50音「あ」行测试
+  
+  人物列表:
+    - 姓名: 若木娘  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 我  #第二个人物昵称
+      方向: right   #定位该人物为右侧弹出
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+                  #图片可以通过上方工具栏的图片功能上传
+
+  内容:
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 欢迎来到【50音「あ」行测试】~
+
+          - 本次测试共5道单选。
+
+          - 答题前需要输入你的姓名、手机，你的数据将会呈现在若木的专属数据库中~
+
+          - 话不多说，我们开始吧！
+          
+          - （程序打开需要时间，请耐心等待）
+
+    - 沙盒: 
+        只读: 是
+        沙盒类型: normal
+        代码: |
+          import random
+          import requests
+          import time
+          
+          input('欢迎来到50音复习小游戏，请按enter键继续\n')
+
+          name = input('请输入你的名字：')
+          tel = int(input('请输入你报名课程的手机号：'))
+
+          time_begin = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+          
+          dict0 = eval('\u007b\u0027\u3042\u0027\u003a\u0020\u0027\u0061\u0027\u002c\u0027\u3044\u0027\u003a\u0020\u0027\u0069\u0027\u002c\u0027\u3046\u0027\u003a\u0020\u0027\u0075\u0027\u002c\u0027\u3048\u0027\u003a\u0020\u0027\u0065\u0027\u002c\u0020\u0027\u304a\u0027\u003a\u0020\u0027\u006f\u0027\u007d')
+          
+          list1 = [i for i in dict0]
+          random.shuffle(list1)
+          dict1 = {}
+          for j in list1:
+              dict1[j] = dict0[j]
+
+          score = 0
+          wrong_list = []
+          result = ''
+
+
+          for i in dict1:
+              voice = input('请输入「{}」的罗马音：'.format(i))
+              if voice == dict1[i]:
+                  score += 1
+                  print('你答对了！')
+              else:
+                  print('你答错了！「{}」的罗马音是「{}」'.format(i, dict1[i]))
+                  wrong_list.append(i)
+
+          time_end = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+
+          if wrong_list:
+              print('\n你记错的假名为：', end='')
+              for w in wrong_list:
+                  fgt_kana = '「{}」'.format(w)
+                  print(fgt_kana, end='')
+                  result += fgt_kana
+          else:
+              print('恭喜你全部答对！送你一朵小红花~')
+
+          headers = {
+              'authority': 'vika.cn',
+              'sec-ch-ua': '" Not A;Brand";v="99", "Chromium";v="98", "Google Chrome";v="98"',
+              'x-space-id': 'spc382Dth2HUg',
+              'x-xsrf-token': '6b6ac2ac-4db6-4cc8-b884-33f9047d8642',
+              'sec-ch-ua-mobile': '?0',
+              'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36',
+              'x-front-version': 'v0.12.0-release.2',
+              'content-type': 'application/json;charset=UTF-8',
+              'x-socket-id': 'hHmrxg87a9vlOUC3AobL',
+              'accept': 'application/json, text/plain, */*',
+              'sec-ch-ua-platform': '"Windows"',
+              'origin': 'https://vika.cn',
+              'sec-fetch-site': 'same-origin',
+              'sec-fetch-mode': 'cors',
+              'sec-fetch-dest': 'empty',
+              'referer': 'https://vika.cn/workbench/fomr85QEAeY1FppyYP',
+              'accept-language': 'zh-CN,zh;q=0.9',
+              'cookie': 'XSRF-TOKEN=6b6ac2ac-4db6-4cc8-b884-33f9047d8642; lang=zh-CN; Hm_lvt_39ab4bbbb01e48bee90b6b17a067b9f1=1645880618; _gcl_au=1.1.946707199.1645880618; _pk_ses.2305.c718=*; _ga=GA1.2.167484277.1645880619; _gid=GA1.2.8014125.1645880619; sajssdk_2015_cross_new_user=1; SESSION=OWY1MzYxMTQtN2QzMy00ZGRlLTg5YWUtYjZmMmJiZjg3ZTJh; sensorsdata2015jssdkcross=%7B%22distinct_id%22%3A%22527c8be85dce4e47ad4c2689857ee461%22%2C%22first_id%22%3A%2217f36214e54bce-02e28086d905448-a3e3164-1327104-17f36214e55966%22%2C%22props%22%3A%7B%22%24latest_traffic_source_type%22%3A%22%E7%9B%B4%E6%8E%A5%E6%B5%81%E9%87%8F%22%2C%22%24latest_search_keyword%22%3A%22%E6%9C%AA%E5%8F%96%E5%88%B0%E5%80%BC_%E7%9B%B4%E6%8E%A5%E6%89%93%E5%BC%80%22%2C%22%24latest_referrer%22%3A%22%22%7D%2C%22%24device_id%22%3A%2217f36214e54bce-02e28086d905448-a3e3164-1327104-17f36214e55966%22%7D; Hm_lpvt_39ab4bbbb01e48bee90b6b17a067b9f1=1645881117; _pk_id.2305.c718=4c2cf1558ca3a6cf.1645880619.1.1645881117.1645880619.; AWSALBTG=UoTBLlfl1K0zFamALPqVgu2ypp5s82EA5pbx2nQASt9U0s5Y1Q6RdoO6dvV1i32bYbRp59hCimt8peQPtbf/3XWmWS7ZAaOzPepib8KlnKL/7klK91W2+4/bA5xUEgCYeGxcJ+u/+AEirz1g1Vj+rIzy7gpdy98/l9I+EWfVsz6ro3ayz5A=; AWSALBTGCORS=UoTBLlfl1K0zFamALPqVgu2ypp5s82EA5pbx2nQASt9U0s5Y1Q6RdoO6dvV1i32bYbRp59hCimt8peQPtbf/3XWmWS7ZAaOzPepib8KlnKL/7klK91W2+4/bA5xUEgCYeGxcJ+u/+AEirz1g1Vj+rIzy7gpdy98/l9I+EWfVsz6ro3ayz5A=; AWSALB=q3mLDLwop3PfbR/llqX4ehrgg0OTFXQoiryvVHiwdPCogq5wOIVRqMX43qb+BIy1HIq6TdEPw8nmzVRldOto5+OZZbDN42D4VDMofUhP0GuyMNz10nvoEhf086O4; AWSALBCORS=q3mLDLwop3PfbR/llqX4ehrgg0OTFXQoiryvVHiwdPCogq5wOIVRqMX43qb+BIy1HIq6TdEPw8nmzVRldOto5+OZZbDN42D4VDMofUhP0GuyMNz10nvoEhf086O4; _gali=VIKA_FORM_CONTAINER',
+          }
+
+          data = '{"fldb5FrK3KcuC":[{"type":1,"text":"%s"}],"fldUzgwxkGwFM":[{"type":1,"text":"%d"}],"fld5uNCnuVIva":[{"type":1,"text":"%s"}],"fldLvpHMtCfhA":[{"type":1,"text":"%s"}],"fldnKn6kwrAho":[{"type":1,"text":"%s"}]}'%(name, tel, result, time_begin, time_end)
+          data = data.encode('utf-8')
+
+          response = requests.post('https://vika.cn/nest/v1/form/fomr85QEAeY1FppyYP/addRecord', headers=headers, data=data)
+
+          print('\n你的总分是{}'.format(score))
+
+          input('至此，游戏结束咯，按确定键退出对话框，然后按enter键继续课程')
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 上面的答题记录已经存储至若木的数据库，你可以联系后台查看噢
