@@ -119,7 +119,7 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 哈哈哈，你们俩好像都有各自的道理嘛~
-        - 实际上，这样的矛盾真实地发生在日本。
+        - 实际上，有关假名废除与否的争论，真实地发生在日本。
         - 在日本社会，大家曾经为是否废除日语中的汉字进行过讨论
         - 最终，日语中的汉字还是给保留了下来。想想这是为什么？
 
@@ -144,7 +144,12 @@ $schema: Dialog
         链接: https://zhidao.baidu.com/question/2139168891040821988.html
         align: 居中
         说明: 大哥冻手吗？
-    
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - 哈哈哈哈~虽然略显夸张，但只要明白为啥保留汉字就好
+
     - 大纲:
         标题: 1.2 平、片假名和罗马音的关系
         等级: 2
@@ -152,10 +157,53 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - 好的，刚刚提到的日语假名的注音功能。
-        - 罗马音是为了方便西方人学习，而创造出来的，用来标注假名的发音。
-        - 而在日文中，假名又分为平假名和片假名。
-        - 一个平假名，可以对应一个片假名，两者发音相同。反之亦然。
+        - 刚刚提到的日语是用假名注音的。而假名本身，又可以用罗马音来标注发音。
+        - 其实，罗马音是为了方便西方人学习，而创造出来的。
+        - |
+          而一个罗马音，可以对应一个平假名和一个片假名——
+          <table>
+          <tr>
+            <td><strong>罗马音</strong></td>
+            <td><strong>平假名</strong></td>
+            <td><strong>片假名</strong></td>
+            <td align="middle"><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><strong>a</strong></td>
+            <td>あ</td>
+            <td>ア</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=あ&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>i</strong></td>
+            <td>い</td>
+            <td>イ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=い&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>u</strong></td>
+            <td>う</td>
+            <td>ウ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=う&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>e</strong></td>
+            <td>え</td>
+            <td>エ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=え&le=jap&type=2" controls/></td>
+          </tr>          
+
+          <tr>
+            <td><strong>o</strong></td>
+            <td>お</td>
+            <td>オ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=お&le=jap&type=2" controls/></td>
+          </tr> 
+          </table>          
     - 发言:
         谁: 我
         说:
@@ -164,8 +212,8 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - 这个好理解，就像英语字母有大写和小写一样。
-        - 除了句首字母要大写外，英语还会有一种情况用到大写。下面我来举一个例子。
+        - 这个好理解，就像英语字母有大写和小写一样——把【平假名】看成【小写字母】，【片假名】看成【大写字母】。
+        - 在英语中，除了句首字母要大写外，英语还会有一种情况用到大写。下面我来举一个例子——
         - |
           这是一句英文，意思是【那真是了不起！】
           - That's really fantastic!
@@ -300,7 +348,33 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - 其实，你在学习拼音的时候，有没有发现【ka】和【ga】在嘴型上是一样的
+        - |
+          其实，你在学习拼音的时候，有没有发现【ka】和【ga】在嘴型上是一样的？
+
+          <table>
+          <tr>
+            <td><strong>罗马音</strong></td>
+            <td><strong>平假名</strong></td>
+            <td><strong>片假名</strong></td>
+            <td align="middle"><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><strong>ka</strong></td>
+            <td>か</td>
+            <td>カ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=か&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>i</strong></td>
+            <td>が</td>
+            <td>ガ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2" controls/></td>
+          </tr>
+
+          </table> 
+
     - 发言:
         谁: 我
         说:
@@ -315,7 +389,13 @@ $schema: Dialog
 
           - 注意：日语中的清/浊音，在语音学中并不是真正的清/浊音，而是送气/不送气音。
           
-        - 从假名字型看，【浊音】和【清音】书写非常相似，区别仅仅是右上角的符号。
+        - |
+          从假名字型看，【浊音】和【清音】书写非常相似，区别仅仅是右上角的符号。
+          <table>
+          <tr>
+            <td><img src="https://riyutool.com/kanjisvg/0304b.svg"></td>
+            <td><img src="https://riyutool.com/kanjisvg/0304c.svg"></td>
+          </tr></table>
         - 现在只是介绍一下，不理解它也没关系，后面的课程我们会逐步渗透
     - 发言:
         谁: 我
@@ -331,19 +411,48 @@ $schema: Dialog
         说: 
         - 好的，在介绍这三个概念之前，我要说明一下：日语是一种节拍语言
         - 也就是说，基本上每个假名都会表示一个音节。
-        - 而体现上述性质的发音概念，上面介绍到的拨音，还有拗音、长音、促音。
-        - 同样，现在也只是简单介绍，后面的课程我们会逐步渗透
-        - 【拗音】就是把两个音节缩合在一个音节里面。如【きゃ = き + や】，即【kya = ki + ya】。
+        - 而拗音、长音、促音，以及上面介绍到的拨音，能够很好地体现日语的节拍性。
+        - 同样，现在也只是简单介绍，后面的课程我们会逐步渗透——
+
         - |
-          【促音】是在日语中用来表示停顿，正好占用一个音节。平假名写法为【っ】、 片假名【ッ】。比如：
-          <div><ruby><rb>がっこう</rb><rt>ga k ko u</rt></div>（学校）
+          【促音】在日语中用来表示停顿，正好占用一个音节。
+          - 写法：平假名写法为【**っ**】、 片假名【**ッ**】
+
+          <div><ruby><rb>がっこう</rb><rt>ga k ko u</rt>（学校）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=学校&le=jap&type=2" controls/></div>
+          <div><ruby><rb>チャット</rb><rt>cha t to</rt>（聊天）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=チャット&le=jap&type=2" controls/></div>
+          <div><ruby><rb>わかった</rb><rt>wa ka t ta</rt>（理解了）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=分かった&le=jap&type=2" controls/></div>
+
+        - 从罗马音标注可以看到，在促音时，需要准备下一个假名发音的嘴型。
+        - 也就是说，在促音位置标注罗马音时，取下一个假名罗马音的辅音字母即可。
+
+    - 发言: 
+        谁: 若木娘
+        说: 
         - |
           【长音】就是把一个假名拉长一个音节来读。
-          <div><ruby><rb>これはいいですね</rb><rt>ko re ha i i de su ne</rt></div>
+          <div><ruby><rb>su</rb><rt>su shi</rt>（大厦）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=学校&le=jap&type=2" controls/></div>
+          <div><ruby><rb>ビール</rb><rt>su u shi</rt>（啤酒）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=チャット&le=jap&type=2" controls/></div>
+        - |          
+          在片假名中，长音用「ー」表示
+          <div><ruby><rb>ビル</rb><rt>bi ru</rt>（大厦）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=学校&le=jap&type=2" controls/></div>
+          <div><ruby><rb>ビール</rb><rt>bi i ru</rt>（啤酒）</div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=チャット&le=jap&type=2" controls/></div>
+
+
+    - 发言: 
+        谁: 若木娘
+        说: 
         - |
           - 【拗音】就是把两个音节缩合在一个音节里面。如【りゅ = り + **ゅ**】，即【ryu = ri + yu】。
+          <div>りゅ<audio src="https://dict.youdao.com/dictvoice?audio=りゅう&le=jap&type=2" controls/></div>
           - 不同的是，【り**ゆ**】（ri yu）读起来要占用两个音节。
-
+          <div>りゆ<audio src="https://dict.youdao.com/dictvoice?audio=りゆ&le=jap&type=2" controls/></div>
           ***注：「ゃ」「ゅ」「ょ」分别为「や」「ゆ」「よ」的缩小版字体，两者在计算机中拥有不同的字符编码***（了解即可）
 
         - |
