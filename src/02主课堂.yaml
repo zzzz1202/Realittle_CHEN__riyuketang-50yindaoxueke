@@ -43,12 +43,14 @@ $schema: Dialog
                   #图片可以通过上方工具栏的图片功能上传
 
   内容:
+    - 引用:
+        文本: 每点击屏幕下方enter键，课程就会弹出新的一句噢~
 
     - 发言:
         谁: 若木娘  
         说:
-        - 大家好！我是若木娘~欢迎来到若木AI交互课程！（每点击屏幕下方enter键，课程就会弹出新的一句） #对话格式
-        - 今天，让我来带大家学习50音
+        - 大家好！我是若木娘~欢迎来到若木AI交互课程！#对话格式
+        - 在学习50音之前，首先来了解日语是一种什么样的语言~
 
     - 大纲:
         标题: 1.日语书写形式
@@ -62,6 +64,7 @@ $schema: Dialog
         - |
           请看下面这一句日文：
           - 日本語が上手になりたい！
+          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
     - 发言:
         谁: 我
@@ -87,7 +90,8 @@ $schema: Dialog
         - |
           在日文中，汉字也会有自己的假名注音：
           - <div><ruby><rb>日本語</rb><rt>にほんご</rt></ruby>が
-          <ruby><rb>上手</rb><rt>じょうず</rt></ruby>になりたい！</div>
+          <ruby><rb>上手</rb><rt>じょうず</rt></ruby>になりたい</div>
+          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
     - 发言:
         谁: 我
@@ -100,6 +104,7 @@ $schema: Dialog
         - |
           当然可以，就像这样：
           - にほんごがじょうずになりたい！
+          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
     - 发言:
         谁: 你
@@ -134,7 +139,12 @@ $schema: Dialog
     - 发言:
         谁: 我
         说:
-        - 原来如此~
+        - 原来如此~突然想起当年的冷笑话，一切源于【动手】和【冻手】同音了……
+
+    - 内嵌:
+        链接: https://zhidao.baidu.com/question/2139168891040821988.html
+        align: 居中
+        说明: 大哥冻手吗？
     
     - 大纲:
         标题: 1.2 平、片假名和罗马音的关系
@@ -156,19 +166,26 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 这个好理解，就像英语字母有大写和小写一样。
+        - 除了句首字母要大写外，英语还会有一种情况用到大写。下面我来举一个例子。
         - |
-          我们可以见到，在英语文本中，有些单词会全部大写：
+          这是一句英文，意思是【那真是了不起！】
           - That's really fantastic!
+        - |
+          而当我们要强调【了不起】这个意思的时候，我们可以把【fantastic】全用大写字母：
           - That's really FANTASTIC!
-          这样可以突出重点信息，表示强调的作用。
+          
+          这样可以**突出重点信息**，表示**强调**的作用。
 
-        - 同样地，当日语文本中突然有几个片假名“鹤立鸡群”，就可能提示你：这个词很重要！
+        - |
+          同样道理，当日语文本中突然有几个片假名“鹤立鸡群”，就可能提示你：这个词很重要！
+          - 君がダイスキです！
+          <audio src="https://dict.youdao.com/dictvoice?audio=君がダイスキです&le=jap&type=2" controls/>
 
     - 发言:
         谁: 我
         说:
         - 确实，而且我觉得日语保留汉字，也是一样的道理
-        - 毕竟汉字和假名看着还是有区别的，同样可以突出重点信息。
+        - 毕竟汉字和假名看着还是有区别的，同样可以突出重点信息
 
     - 发言:
         谁: 若木娘
@@ -177,9 +194,8 @@ $schema: Dialog
 
         - 说回片假名——除了表强调，它更多是表示外来语。
         - |
-          比如英语中的ice cream，引入日语时会取相近的读音，并用片假名表示
+          比如英语中的【ice cream】，引入日语时会取相近的读音，并用片假名表示
           <table>
-
           <tr>
                 <td style="font-size:20px"><div><ruby><rb>ice</rb><rt><strong style="color:red">ア</strong>イス</rt></ruby><ruby><rb>cream</rb><rt>クリーム</rt></ruby></div></td>
 
@@ -194,6 +210,18 @@ $schema: Dialog
 
           </table>
 
+        - 其实，大量的外来语已经变成了日语的一部分。在用日语交流的时候，用到的词汇20%~30%都是外来语。
+        - 所以，如果有一定的英语基础，那么这些外来语也能触类旁通噢
+
+        - 在下面的日本街头采访中，受访者在接受一项挑战：如何用日语本身表达一些常用外来语
+
+    - 内嵌:
+        链接: https://player.bilibili.com/player.html?bvid=BV1Cb411p7um
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - 当然，片假名不止以上两种用途，日后我们还会继续拓展。
         - 好了，日语的基本书写形式就介绍到这里。
         - 下面，我来介绍日语假名和发音概念框架。
 
@@ -314,8 +342,44 @@ $schema: Dialog
           【长音】就是把一个假名拉长一个音节来读。
           <div><ruby><rb>これはいいですね</rb><rt>ko re ha i i de su ne</rt></div>
         - |
-          【拗音】就是把两个音节缩合在一个音节里面。如【きゃ = き + や】，即【kya = ki + ya】。
-          而【きや】（ki ya）读起来要占用两个音节。
+          - 【拗音】就是把两个音节缩合在一个音节里面。如【りゅ = り + **ゅ**】，即【ryu = ri + yu】。
+          - 不同的是，【り**ゆ**】（ri yu）读起来要占用两个音节。
+
+          名词解释：
+          - 名词: 「ゃ」「ゅ」「ょ」
+            解释: 分别为「や」「ゆ」「よ」的缩小版字体，两者在计算机中拥有不同的字符编码
+
+        - |
+          - ***为了更好的效果，请使用电脑端学习***
+          - ***若使用手机端，推荐打开横屏模式***
+
+          <table>
+              <tr>
+                  <td><strong>假名标注</strong></td>
+                  <td><strong>罗马音标注</strong></td>
+                  <td><strong>中文含义</strong></td>
+                  <td align="center"><strong>音频</strong></td>
+              </tr>
+
+                      <tr>
+                          <td><div><ruby><rb>理由</rb><rt>りゆう</rt></ruby></div></td>
+                          <td align="middle"><div>
+          <span class="morpheme"><ruby>理由<rp>[</rp><rt>ri yu u</rt><rp>]</rp></ruby></span>
+          </div></td>
+                          <td align="middle"><div>原因</div></td>
+                          <td><audio src="https://dict.youdao.com/dictvoice?audio=理由&le=jap&type=2"  controls/></td>
+                      </tr>
+                  
+                      <tr>
+                          <td><div><ruby><rb>龍</rb><rt>りゅう</rt></ruby></div></td>
+                          <td align="middle"><div>
+          <span class="morpheme"><ruby>龍<rp>[</rp><rt>ryu u</rt><rp>]</rp></ruby></span>
+          </div></td>
+                          <td align="middle"><div>龙（姓氏）</div></td>
+                          <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%82%8A%E3%82%85%E3%81%86&salt=1648705274779&sign=57A92CE79D9FC8EBF168499E3898900D&appKey=2423360539ba5632&langType=auto&speed=1&.mp3"  controls/></td>
+                      </tr>
+                  
+          </table>
 
 
           
