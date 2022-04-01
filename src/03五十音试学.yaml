@@ -151,12 +151,20 @@ $schema: Dialog
                 <td><strong>中文含义</strong></td>
                 <td align="center"><strong>音频</strong></td>
               </tr>
-                <tr>
-                    <td style="font-size:20px"><div><ruby><rb>雨</rb><rt><strong style="color:red">あ</strong>め</rt></ruby>が<ruby><rb>降</rb><rt>ふ</rt></ruby>りました</div></td>
-                    <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby>雨<rp>[</rp><rt><strong style="color:red">a</strong>me</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>が<rp>[</rp><rt>ga</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>降<rp>[</rp><rt>hu</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>り<rp>[</rp><rt>ri</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>まし<rp>[</rp><rt>ma shi</rt><rp>]</rp></ruby></span><span class="morpheme"><ruby>た<rp>[</rp><rt>ta</rt><rp>]</rp></ruby></span></div></td>
-                    <td>下雨了</td>
-                    <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E9%9B%A8%E3%81%8C%E9%99%8D%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F&salt=1647945007614&sign=B6D85AC02A99CBABD02C4F4188469291&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
-                </tr>
+              <tr>
+                  <td style="font-size:20px"><div><ruby><rb>雨</rb><rt><strong style="color:red">あ</strong>め</rt></ruby>が<ruby><rb>降</rb><rt>ふ</rt></ruby>り<ruby><rb>出</rb><rt>だ</rt></ruby>した</div></td>
+                  <td style="font-size:20px"><div>
+                  <span class="morpheme"><ruby>雨<rp>[</rp><rt><strong style="color:red">a</strong>me</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>が<rp>[</rp><rt>ga</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>降<rp>[</rp><rt>hu</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>り<rp>[</rp><rt>ri</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>出<rp>[</rp><rt>da</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>し<rp>[</rp><rt>shi</rt><rp>]</rp></ruby></span>
+                  <span class="morpheme"><ruby>た<rp>[</rp><rt>ta</rt><rp>]</rp></ruby></span>
+                  </div></td>
+                  <td><div>下雨了</div></td>
+                  <td><audio src="https://dict.youdao.com/dictvoice?audio=雨が降り出した&le=jap&type=2"  controls/></td>
+              </tr>
 
                 <tr>
                     <td style="font-size:20px"><ruby><rb>赤</rb><rt><strong style="color:red">あ</strong>か</rt></ruby>い</td>

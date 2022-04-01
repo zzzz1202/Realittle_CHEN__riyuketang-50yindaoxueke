@@ -9,8 +9,11 @@ $schema: Dialog
       等级: 1
     - 标题: 1.1 汉字和假名的关系
       等级: 2  
-    - 标题: 1.2 平、片假名和罗马音的关系
+    - 标题: 1.2 日语的声调
       等级: 2
+    - 标题: 1.3 平、片假名和罗马音的关系
+      等级: 2
+
 
     - 标题: 2.假名 & 发音概念框架
       等级: 1
@@ -45,7 +48,8 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  
         说:
-        - 大家好！我是若木娘~欢迎来到若木AI交互课程！#对话格式
+        - 大家好！我是若木娘~欢迎来到若木AI交互课程！
+
         - 在学习50音之前，首先来了解日语是一种什么样的语言~
 
     - 大纲:
@@ -143,19 +147,109 @@ $schema: Dialog
         说明: 大哥冻手吗？
 
     - 发言:
+        谁: 你
+        说:
+        - 对了，我有个猜测：日语是不是跟中文一样，也有声调？
+        - 假如汉语没有声调，即便书面语可以用汉字区别开同音词，口语交流也十分麻烦呀
+
+    - 发言:
         谁: 若木娘
         说:
-        - 哈哈哈哈~虽然略显夸张，但只要明白为啥保留汉字就好
+        - 这个类比很好嘛~下面我来介绍一下日语的声调
 
     - 大纲:
-        标题: 1.2 平、片假名和罗马音的关系
+        标题: 1.2 日语的声调
+        等级: 2
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - |
+          如果你们有用过日语词典，你们一定会看到：待查词语旁边，既有纯假名书写，又有一个内含数字的圈圈~
+          <img src="https://static.cleword.cn/uploads/e582cfb7/9BbX-kMYsOFT1g0FbYKzW.webp.png">
+
+        - 这个圈圈，表示了单词中各音节的音调高低。这种标记方法称为【数字式】。它在字典和教科书上最常见。待会我将介绍它具体怎么用。
+
+        - |
+          还有一种主要标记方法为【画线式】。这种方法比较一目了然，即在单词的假名上方划线，被划到的音节发高音，否则发低音。
+          <table>
+
+          <tr>
+            <td><strong>画线式</strong></td>
+            <td><strong>中文含义</strong></td>
+            <td><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div></td>
+            <td>早上</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=あさ&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><div>あ<ruby><rb>たらし</rb><rt>—————┒</rt></ruby>い</div></td>
+            <td>新的</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=あたらしい&le=jap&type=2" controls/></td>
+          </tr>
+
+          </table>
+
+    - 发言:
+        谁: 我
+        说:
+        - emm感觉【数字式】比【画线式】还要复杂诶……
+    - 发言:
+        谁: 若木娘
+        说:
+        - |        
+          不怕不怕~下面我会把【数字式】分成三大类介绍——你可以边看边体会读音
+
+          ***注：在下方各示例中，第二行为【数字式】，第三行为【画线式】***
+
+        - |          
+          ①：表示第一个音节高，后面的音节低
+          - あさ ①
+          - <div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div>
+          - <div><ruby><rb>a </rb><rt>—┒</rt></ruby>sa</div>
+          - <audio src="https://dict.youdao.com/dictvoice?audio=あさ&le=jap&type=2" controls/>
+
+        - |
+          ②、③、④……：表示第一个音节低，第二个到圈圈数字表示的序号音节高
+          - あたらしい ④
+          - <div>あ<ruby><rb>たらし</rb><rt>—————┒</rt></ruby>い</div>
+          - <div>a <ruby><rb>ta ra shi</rb><rt>——————┒</rt></ruby> i</div>
+          - <audio src="https://dict.youdao.com/dictvoice?audio=あたらしい&le=jap&type=2" controls/>
+
+        - |
+          ⓪：表示第一个音节低，后面的音节以及接在本单词后面的第一个音节高
+          - にほんご ⓪
+          - <div>に<ruby><rb>ほんご</rb><rt>————</rt></ruby></div>
+          - <div>ni <ruby><rb>ho n go</rb><rt>—————</rt></ruby></div>
+          - <audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/>          
+
+        - 可能这讲得比较拗口，下面我拿课程开头的那句话来举个栗子——
+
+        - |
+          - 日本語が上手になりたい
+          - <div>に<ruby><rb>ほんごが</rb><rt>————┒</rt></ruby>じょ<ruby><rb>うず</rb><rt>——┒</rt></ruby>にな<ruby><rb>りた</rb><rt>——┒</rt></ruby>い！</div>
+          - <div>ni <ruby><rb>ho n go ga</rb><rt>——————┒</rt></ruby> jo <ruby><rb>u zu</rb><rt>———┒</rt></ruby> ni na <ruby><rb>ri ta</rb><rt>——┒</rt></ruby> i</div>
+          - <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我
+        说:
+        - 诶？怎么突然出现英文字母呢？读起来跟音频的发音很像
+
+    - 大纲:
+        标题: 1.3 平、片假名和罗马音的关系
         等级: 2
 
     - 发言:
         谁: 若木娘
         说:
         - 刚刚提到的日语是用假名注音的。而假名本身，又可以用罗马音来标注发音。
-        - 其实，罗马音是为了方便西方人学习，而创造出来的。
+        - 其实，罗马音是为了方便西方人学习，而创造出来的
+        - 而由于汉语拼音以拉丁文的形式书写，所以用罗马音学假名发音同样适合我们
         - |
           而一个罗马音，可以对应一个平假名和一个片假名——
           <table>
@@ -200,7 +294,8 @@ $schema: Dialog
             <td>オ</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=お&le=jap&type=2" controls/></td>
           </tr> 
-          </table>          
+          </table>
+          
     - 发言:
         谁: 我
         说:
@@ -364,7 +459,7 @@ $schema: Dialog
           </tr>
 
           <tr>
-            <td><strong>i</strong></td>
+            <td><strong>ga</strong></td>
             <td>が</td>
             <td>ガ</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2" controls/></td>
@@ -425,7 +520,7 @@ $schema: Dialog
 
         - |
           【促音】在日语中用来表示停顿，正好占用一个音节。
-          - 写法：平假名【**っ**】、 片假名【**ッ**】
+          - 写法：平假名【**っ**】、 片假名【**ッ**】（不用急着记）
 
           <div><ruby><rb>がっこう</rb><rt>ga k ko u</rt>（学校）</div>
           <div><audio src="https://dict.youdao.com/dictvoice?audio=学校&le=jap&type=2" controls/></div>
@@ -515,7 +610,7 @@ $schema: Dialog
         谁: 若木娘
         说:           
 
-          - 好啦，有关日语发音的知识，大家理解了嘛？理解了就扣个1~
+        - 好啦，有关日语发音的知识，大家理解了嘛？理解了就扣个1~
 
     - 单选:
         选项:
@@ -592,6 +687,7 @@ $schema: Dialog
         谁: 若木娘
         说: 
         - 待会我会介绍50音教学安排，在此之前你可以先体验学习第一个假名
+        - 接下来，请点击下方的卡片，看看我们假名「あ」是怎么教的
 
     - 大纲:
         标题: 3.课程初体验
@@ -616,7 +712,7 @@ $schema: Dialog
         谁: 若木娘
         说:  
         - 嗯嗯，主要是我们想把课程设计得有趣一些，这样学习能够摆脱枯燥的重复呢~
-        - 下面，我来介绍50音的教学安排
+        - 上面展示了单个假名的基本学习结构，下面我来介绍50音的教学安排
 
     - 大纲:
         标题: 3.2 50音教学安排
@@ -625,7 +721,7 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - 下面是50音教学安排。在教50音的过程中，我会逐步融入相关发音概念，并简单非常基础的语法，帮助你搭建起日语学习的框架噢
+        - 在教50音的过程中，我会逐步融入相关发音概念，并简单非常基础的语法，帮助你搭建起日语学习的框架噢
         - |
           #### day1
           - 「あ」「か」「わ」「や」行共15个假名
