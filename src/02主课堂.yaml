@@ -229,7 +229,7 @@ $schema: Dialog
           - にほんご ⓪
           - <div>に<ruby><rb>ほんご</rb><rt>————</rt></ruby></div>
           - <div>ni <ruby><rb>ho n go</rb><rt>—————</rt></ruby></div>
-          - <audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/
+          - <audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/>
 
           而当数字式为②、③、④……，接在本单词后面的助词发低音
 
