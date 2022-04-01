@@ -122,6 +122,7 @@ $schema: Dialog
         - 在这句话中，【日本語】读作【にほんご】，【上手】读作【じょうず】
 
         - |
+          和中文一样，日语里每个汉字都有自己的读音：
           <table>
 
           <tr>
@@ -131,25 +132,25 @@ $schema: Dialog
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>言語</rb><rt>げんご</rt></ruby></div></td>
+            <td style="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
             <td>语言</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2" controls/></td>
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></div></td>
+            <td style="font-size:20px"><div><ruby><rb>日本<strong style="color:red">語</strong></rb><rt>にほん<strong style="color:red">ご</strong></rt></ruby></div></td>
             <td>日语</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/></td>
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>以上</rb><rt>いじょう</rt></ruby></div></td>
+            <td style="font-size:20px"><div><ruby><rb>以<strong style="color:red">上</strong></rb><rt>い<strong style="color:red">じょう</strong></rt></ruby></div></td>
             <td>以上</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=以上&le=jap&type=2" controls/></td>
           </tr>
           
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>上手</rb><rt>じょうず</rt></ruby></div></td>
+            <td style="font-size:20px"><div><ruby><rb><strong style="color:red">上</strong>手</rb><rt><strong style="color:red">じょう</strong>ず</rt></ruby></div></td>
             <td>精通</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2" controls/></td>
           </tr>
@@ -158,7 +159,7 @@ $schema: Dialog
     - 发言:
         谁: 我
         说:
-        - 那是不是说汉字【上】在日语里就读成【じょう】，【語】就读成【ご】呢？
+        - 那是不是说，汉字【上】在日语里就读成【じょう】，【語】就读成【ご】呢？
 
     - 发言:
         谁: 若木娘
@@ -840,39 +841,10 @@ $schema: Dialog
         说:
         - 在教50音的过程中，我会逐步融入相关发音概念，并简单非常基础的语法，帮助你搭建起日语学习的框架噢
 
-        - |
-          #### day1：「あ」「か」「や」行
-          - 共13个假名
-          - 长音（「あ」引入）
-          - 清音/浊音（由「か」引入）
-          - 拗音（由「や」引入）
-          - 单词的音调
-          - 形容词（假名i）
-          
-          #### day2：「わ」「は」行
-          - 共7个假名
-          - 助词/格助词（が、は、を）（可以先不要提及这些是格助词）
-          - 主宾谓结构，以及「は」的不同读音
-          - 外来语（「ウ　ジャヴァ　ウィキペディア　ウェチャット」，由「わ」引入）
-          - 外来语（「ふ ファイル」「は」行引入）
-          - 半浊音（「は」行引入）
-
-          #### day3：「ま」「な」行
-          - 共10个假名
-          - 助词/格助词（に、へ）
-          - 二类形容词
-          - 敬语desu/dehaarimasen/dehanai、masu的简单提及
-
-          #### day4：「さ」「た」行
-          - 共10个假名
-          - 外来语（「さ」「た」行）
-          - 助词/格助词（と、で）
-          - 三类动词suru、masu的通用规律以及过去式mashita（简单）
-
-          #### day5：「ら」行
-          - masu的通用规律（进阶）
-          - 一、二、三类动词的介绍、自动词/他动词，te形。
-          - 助词/格助词（から、まで）
+    - 内嵌:
+        链接: https://shimo.im/docs/pmkxQgDLOOS2pXAN/
+        对齐: 居中
+        说明: 日语交互课-50音教学大纲（无需登录，直接访问）
     
     - 撒花: 
     - 完课: 
