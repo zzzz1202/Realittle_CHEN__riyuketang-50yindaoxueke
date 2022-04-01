@@ -24,16 +24,71 @@ $schema: Slideshow
             <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="300px" height="300px" align="middle">
 
       - 文本: |
-            ###日语到底是一种怎样的语言？
+            ##日语和汉语有什么关系？
+            <h2><div><strong>
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>と</rb><rt>to</rt></ruby>
+            <ruby><rb>中国語</rb><rt>chuu goku　go</rt></ruby>
+            <ruby><rb>は</rb><rt>wa</rt></ruby>
+            <ruby><rb>どんな</rb><rt>do n na</rt></ruby>
+            <ruby><rb>関係</rb><rt>kan kei</rt></ruby>
+            <ruby><rb>が</rb><rt>ga</rt></ruby>
+            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>
+            </strong>
+            </div></h2>
+
+            <audio src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" controls/>
+
      
       - 文本: |
-            ###50音该怎么记忆？
+            ## 50音假名该怎么记忆？
+            
+            <h2><div><strong>
+            <ruby><rb>仮名</rb><rt>ka na</rt></ruby>
+            <ruby><rb>は</rb><rt>wa</rt></ruby>
+            <ruby><rb>どう</rb><rt>do u</rt></ruby>
+            <ruby><rb>覚えた</rb><rt>obo e ta</rt></ruby>
+            <ruby><rb>ほう</rb><rt>ho u</rt></ruby>
+            <ruby><rb>が</rb><rt>ga</rt></ruby>
+            <ruby><rb>いい</rb><rt>i i</rt></ruby>
+            ？
+            </strong>
+            </div></h2>
+
+            <audio src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" controls/>
       
       - 文本: |
-            ###记完假名之后，我们该怎么学日语？
-      
+            ## 我们该怎么学日语？
+            
+            <h2><div><strong>
+            <ruby><rb>どうやって</rb><rt>do u ya t te</rt></ruby>
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>を</rb><rt>wo</rt></ruby>
+            <ruby><rb>勉強</rb><rt>ben kyou</rt></ruby>
+            <ruby><rb>すれば</rb><rt>su re ba</rt></ruby>
+            <ruby><rb>いい</rb><rt>i i</rt></ruby>
+            <ruby><rb>ですか</rb><rt>de su ka</rt></ruby>
+            ？
+            </strong>
+            </div></h2>
+
+            <audio src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" controls/>
       - 文本: 
             |
             ##现在就开始了解吧~💃
+            
+            <h2><div><strong>
+            <ruby><rb>今</rb><rt>i ma</rt></ruby>
+            、
+            <ruby><rb>始め</rb><rt>haji me</rt></ruby>
+            <ruby><rb>ましょう</rb><rt>ma sho u</rt></ruby>
+            </strong>
+            ～
+            </div></h2>   
+
+            <audio src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" controls/>
+            
+
+
             
       - 调用: 02主课堂
