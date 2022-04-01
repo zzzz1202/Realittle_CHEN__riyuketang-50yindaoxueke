@@ -39,6 +39,8 @@ $schema: Slideshow
 
             <audio src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" controls/>
 
+            <点击屏幕可进入下一页>
+
      
       - 文本: |
             ## 50音假名该怎么记忆？
@@ -56,6 +58,8 @@ $schema: Slideshow
             </div></h2>
 
             <audio src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" controls/>
+
+            <点击屏幕可进入下一页>
       
       - 文本: |
             ## 我们该怎么学日语？
@@ -73,6 +77,9 @@ $schema: Slideshow
             </div></h2>
 
             <audio src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" controls/>
+
+            <点击屏幕可进入下一页>
+
       - 文本: 
             |
             ##现在就开始了解吧~💃
@@ -87,6 +94,8 @@ $schema: Slideshow
             </div></h2>   
 
             <audio src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" controls/>
+
+            <点击屏幕可进入主课堂>
             
 
 
