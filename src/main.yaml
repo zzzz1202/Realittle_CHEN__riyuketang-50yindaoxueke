@@ -7,17 +7,21 @@ $schema: Slideshow
 
   内容:
   
-    
-    
-
       - 文本: |
-            ##欢迎来到
-            ##日语50音课程
-           
-            
+            ##欢迎来到日语课堂！
+            <h2><div><strong>
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>クラス</rb><rt>ku ra su</rt></ruby>
+            <ruby><rb>へ</rb><rt>he</rt></ruby>
+            <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>
+            </strong>
+            </div></h2>
+
+            <audio src="https://dict.youdao.com/dictvoice?audio=日本語クラスへようこそ&le=jap&type=2" controls/ align="center">
+
             <点击屏幕可进入下一页>
 
-            <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="400px" height="400px" align="middle">
+            <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="300px" height="300px" align="middle">
 
       - 文本: |
             ###日语到底怎么说，怎么写？
