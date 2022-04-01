@@ -1,7 +1,7 @@
 {
   "name": "日语课堂-50音导学课(内测)",
   "description": "50音课前导学",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "main": "main",
   "input": "src",
   "output": "out",
