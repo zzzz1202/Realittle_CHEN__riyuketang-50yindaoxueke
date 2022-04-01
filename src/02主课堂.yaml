@@ -114,22 +114,56 @@ $schema: Dialog
         - 如果你学过古文，应该知道【假】在古文中是【借】的意思
 
         - |
-          在日文中，汉字也会有自己的假名注音：
+          在日文中，汉字也会有自己的假名注音。一般来说，假名会标注在汉字上方：
           - <div><ruby><rb>日本語</rb><rt>にほんご</rt></ruby>が
           <ruby><rb>上手</rb><rt>じょうず</rt></ruby>になりたい</div>
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
         
         - 在这句话中，【日本語】读作【にほんご】，【上手】读作【じょうず】
 
+        - |
+          <table>
+
+          <tr>
+            <td><strong>日语词汇</strong></td>
+            <td><strong>中文含义</strong></td>
+            <td><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td style="font-size:20px"><div><ruby><rb>言語</rb><rt>げんご</rt></ruby></div></td>
+            <td>语言</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td style="font-size:20px"><div><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></div></td>
+            <td>日语</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td style="font-size:20px"><div><ruby><rb>以上</rb><rt>いじょう</rt></ruby></div></td>
+            <td>以上</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=以上&le=jap&type=2" controls/></td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:20px"><div><ruby><rb>上手</rb><rt>じょうず</rt></ruby></div></td>
+            <td>精通</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2" controls/></td>
+          </tr>
+          </table>
+
     - 发言:
         谁: 我
         说:
         - 那是不是说汉字【上】在日语里就读成【じょう】，【語】就读成【ご】呢？
-        
+
     - 发言:
         谁: 若木娘
         说:
-        - 不是的，这些只是汉字的【音读】形式噢
+        - 不完全对噢，这些只是汉字的【音读】形式
         - 在汉字发音上，日语有【音读】和【训读】两种方式
         - 顾名思义，【音读】指的是接近汉语原有的发音，而【训读】是日语本身就有的读音
         - 在【训读】中，【上】可以读成【うえ】，【語】可以读成【かたり】
