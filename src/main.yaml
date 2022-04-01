@@ -19,30 +19,17 @@ $schema: Slideshow
 
             <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="400px" height="400px" align="middle">
 
-
-          
-          
-      
-      
-      - 图文:
-          文本: |
+      - 文本: |
             ###日语到底怎么说，怎么写？
      
-          图片: https://static.cleword.cn/uploads/488d04a9/updW-5b4Z9s2Zd91Rif9F.webp.png
-      - 图文:
-          文本: |
-            ###50音该怎么记忆？
-           
-          图片: https://static.cleword.cn/uploads/488d04a9/GrXivUJ8fdS56aqpuHmZd.webp.png
-      
-      - 图文:
-          文本: |
-            ###记完之后，我们该怎么学？
-    
-          图片: https://static.cleword.cn/uploads/488d04a9/OKclxZ7d4V8LoWH9KDTBg.webp.png
-      
-      
 
+
+      - 文本: |
+            ###50音该怎么记忆？
+      
+      - 文本: |
+            ###记完之后，我们该怎么学？
+      
       - 文本: 
             |
             ##现在就开始了解吧~💃
