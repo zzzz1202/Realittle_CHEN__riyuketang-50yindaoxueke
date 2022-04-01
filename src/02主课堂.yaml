@@ -132,7 +132,7 @@ $schema: Dialog
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
+            <td fontstyle="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
             <td>语言</td>
             <td><audio src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2" controls/></td>
           </tr>
@@ -632,12 +632,23 @@ $schema: Dialog
           - （了解即可：日语中的清/浊音，在语音学中并不是真正的清/浊音，而是送气/不送气音）
           
         - |
-          从假名字型看，【浊音】和【清音】书写非常相似，区别仅仅是右上角的符号。
+          从假名字型看，【浊音】和【清音】书写非常相似，区别仅仅是右上角的符号（**゛**）
           <table>
+          <tr align="middle" style="font-size:20px">
+            <td>ka</td>
+            <td>ga</td>
+          </tr>          
+
           <tr>
             <td><img src="https://riyutool.com/kanjisvg/0304b.svg"></td>
             <td><img src="https://riyutool.com/kanjisvg/0304c.svg"></td>
-          </tr></table>
+          </tr>
+
+          <tr>
+            <td><img src="https://riyutool.com/kanjisvg/030ab.svg"></td>
+            <td><img src="https://riyutool.com/kanjisvg/030ac.svg"></td>
+          </tr>          
+          </table>
         - |
           总之，我介绍【清/浊音】，是为了传达一个信号：
 
