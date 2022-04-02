@@ -208,8 +208,15 @@ $schema: Dialog
         说:
         - |
           hhh你可以通过查阅字典看读音，或者说通过汉字上方标注的假名来读就好~
-          - <div><ruby><rb>日本語</rb><rt style="color:red">にほんご</rt></ruby>が
-          <ruby><rb>上手</rb><rt style="color:red">じょうず</rt></ruby>になりたい</div>
+          - <div>
+            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
+            <span onclick="が.play()"><u>が</u></span>
+            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby>
+            <span onclick="に.play()"><u>に</u></span>
+            <span onclick="なりたい.play()"><u>なりたい</u></span>
+            </div>
+
+          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
     - 发言:
         谁: 我
@@ -298,31 +305,35 @@ $schema: Dialog
         - 【数字式】在字典和教科书上最常见。待会我将介绍它具体怎么用。
 
         - |
-          还有一种主要标记方法为【画线式】。这种方法比较一目了然，即在单词的假名上方划线，被划到的音节发高音，否则发低音。
+          <audio id="あさ" src="https://dict.youdao.com/dictvoice?audio=あさ&le=jap&type=2">
+          <audio id="あたらしい" src="https://dict.youdao.com/dictvoice?audio=あたらしい&le=jap&type=2"> 
+
+          还有一种主要标记方法为【画线式】，下面举两个例子——
           <table>
 
           <tr>
+            <td><strong>日语单词</strong></td>
             <td><strong>画线式</strong></td>
             <td><strong>中文含义</strong></td>
-            <td><strong>音频</strong></td>
           </tr>
 
           <tr>
-            <td><div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div></td>
+            <td>朝</td>
+            <td onclick="あさ.play()"><strong><div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div></strong></td>
             <td>早上</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=あさ&le=jap&type=2" controls/></td>
           </tr>
 
           <tr>
-            <td><div>あ<ruby><rb>たらし</rb><rt>—————┒</rt></ruby>い</div></td>
+            <td>新しい</td>
+            <td onclick="あたらしい.play()"><strong><div>あ <ruby><rb>たらし</rb><rt>—————┒</rt></ruby> い</div></strong></td>
             <td>新的</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=あたらしい&le=jap&type=2" controls/></td>
           </tr>
 
           </table>
 
-          - ***为了更好的效果，请使用电脑端***
-          - 若使用手机端，请打开**横屏模式**
+          - ***点击【画线式】一列，可收听单词发音***
+
+          这种方法比较一目了然，即在单词的假名上方划线，被划到的音节发高音，否则发低音。
 
     - 发言:
         谁: 我
