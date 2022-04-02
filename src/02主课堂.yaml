@@ -117,7 +117,13 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 假名是日文拿来进行注音的字符，就跟我们的汉语拼音一样
-        - 之所以叫【假名】，那是因为它们从汉字借用而来
+        - |
+          【仮名<u onclick="仮名.play()" style="color:red">（かな）</u>】
+          【漢字<u onclick="漢字.play()" style="color:red">（かんじ）</u>】
+
+          刚刚你也看到了，上面展示的这两个词中，它们的发音正是括号内的假名
+
+        - 而之所以叫【假名】，那是因为它们从汉字借用而来
         - 如果你学过古文，应该知道【假】在古文中是【借】的意思
 
         - |
@@ -129,9 +135,9 @@ $schema: Dialog
 
           在日文中，汉字也会有自己的假名注音。一般来说，假名会标注在汉字上方：
           - <div>
-            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt>にほんご</rt></ruby>
+            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
             <span onclick="が.play()"><u>が</u></span>
-            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt>じょうず</rt></ruby>
+            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby>
             <span onclick="に.play()"><u>に</u></span>
             <span onclick="なりたい.play()"><u>なりたい</u></span>
             </div>
@@ -141,44 +147,48 @@ $schema: Dialog
         - 在这句话中，【日本語】读作【にほんご】，【上手】读作【じょうず】
 
         - |
+          <audio id="言語" src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2"/>
+          <audio id="以上" src="https://dict.youdao.com/dictvoice?audio=以上&le=jap&type=2"/>
+
           和中文一样，日语里每个汉字都有自己的读音：
           <table>
 
           <tr>
             <td><strong>日语词汇</strong></td>
             <td><strong>中文含义</strong></td>
-            <td><strong>音频</strong></td>
           </tr>
 
           <tr>
-            <td fontstyle="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
+            <td onclick="言語.play()" style="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
             <td>语言</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2" controls/></td>
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>日本<strong style="color:red">語</strong></rb><rt>にほん<strong style="color:red">ご</strong></rt></ruby></div></td>
+            <td onclick="日本語.play()" style="font-size:20px"><div><ruby><rb>日本<strong style="color:red">語</strong></rb><rt>にほん<strong style="color:red">ご</strong></rt></ruby></div></td>
             <td>日语</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/></td>
           </tr>
 
           <tr>
-            <td style="font-size:20px"><div><ruby><rb>以<strong style="color:red">上</strong></rb><rt>い<strong style="color:red">じょう</strong></rt></ruby></div></td>
+            <td onclick="以上.play()" style="font-size:20px"><div><ruby><rb>以<strong style="color:red">上</strong></rb><rt>い<strong style="color:red">じょう</strong></rt></ruby></div></td>
             <td>以上</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=以上&le=jap&type=2" controls/></td>
           </tr>
           
           <tr>
-            <td style="font-size:20px"><div><ruby><rb><strong style="color:red">上</strong>手</rb><rt><strong style="color:red">じょう</strong>ず</rt></ruby></div></td>
+            <td onclick="上手.play()" style="font-size:20px"><div><ruby><rb><strong style="color:red">上</strong>手</rb><rt><strong style="color:red">じょう</strong>ず</rt></ruby></div></td>
             <td>精通</td>
-            <td><audio src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2" controls/></td>
           </tr>
           </table>
+
+          - ***点击左侧【日语词汇】即可发音***
 
     - 发言:
         谁: 我
         说:
-        - 那是不是说，汉字【上】在日语里就读成【じょう】，【語】就读成【ご】呢？
+        - |
+          <audio id="じょう" src="https://dict.youdao.com/dictvoice?audio=じょう&le=jap&type=2">
+          <audio id="ご" src="https://dict.youdao.com/dictvoice?audio=ご&le=jap&type=2">          
+
+          那是不是说，汉字【上】在日语里就读成【<u onclick="じょう.play()">じょう</u>】，【語】就读成【<u onclick="ご.play()">ご</u>】呢？
 
     - 发言:
         谁: 若木娘
