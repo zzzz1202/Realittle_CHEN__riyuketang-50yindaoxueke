@@ -79,14 +79,16 @@ $schema: Dialog
     - 大纲:
         标题: 1.1 汉字和假名的关系
         等级: 2
+
     - 发言:
         谁: 若木娘
         说:
         - |
-          我们来看下面这句日文，它的意思是【想精通日语】：
-          - 日本語が上手になりたい！
-          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
+          我们来看下面这句日文，它的意思是【想精通日语】——
+          - <div onclick="日本語が上手になりたい.play()"><u>日本語が上手になりたい！</u></div>
+          <audio id="日本語が上手になりたい" src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2"/>
 
+          ***PS：点击有下划线的日文，可收听其音频（下同）***
         - 看完之后，你觉得日语是种怎样的语言？
 
     - 发言:
@@ -98,8 +100,13 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 嘿嘿，是不是有种感觉：冥冥之中有点熟悉，但又不是很熟悉~
-        - 那么，我就来介绍一下——日语就是【汉字】和【假名】混合书写的语言
-        - 而你提到的看不懂的画符，就是【假名】
+        - 那么，我就来介绍一下——日语就是【汉字】和【假名】混合书写的语言      
+        - |
+          刚刚你提到看不懂的画符，就是【假名】，在日语中读作【<u onclick="仮名.play()">仮名（かな）</u>】
+          <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=仮名&le=jap&type=2"/>
+        - |
+          而【汉字】在日语中，读作【<u onclick="漢字.play()">漢字（かんじ）</u>】
+          <audio id="漢字" src="https://dict.youdao.com/dictvoice?audio=漢字&le=jap&type=2"/>  
 
     - 发言:
         谁: 我
@@ -110,13 +117,25 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 假名是日文拿来进行注音的字符，就跟我们的汉语拼音一样
-        - 至于为什么叫做【假名】，那是因为这些符号是从汉字借用过来的
+        - 之所以叫【假名】，那是因为它们从汉字借用而来
         - 如果你学过古文，应该知道【假】在古文中是【借】的意思
 
         - |
+          <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"/>
+          <audio id="が" src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2"/>
+          <audio id="上手" src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2"/>
+          <audio id="に" src="https://dict.youdao.com/dictvoice?audio=に&le=jap&type=2"/>
+          <audio id="なりたい" src="https://dict.youdao.com/dictvoice?audio=なりたい&le=jap&type=2"/>
+
           在日文中，汉字也会有自己的假名注音。一般来说，假名会标注在汉字上方：
-          - <div><ruby><rb>日本語</rb><rt>にほんご</rt></ruby>が
-          <ruby><rb>上手</rb><rt>じょうず</rt></ruby>になりたい</div>
+          - <div>
+            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt>にほんご</rt></ruby>
+            <span onclick="が.play()"><u>が</u></span>
+            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt>じょうず</rt></ruby>
+            <span onclick="に.play()"><u>に</u></span>
+            <span onclick="なりたい.play()"><u>なりたい</u></span>
+            </div>
+
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
         
         - 在这句话中，【日本語】读作【にほんご】，【上手】读作【じょうず】
