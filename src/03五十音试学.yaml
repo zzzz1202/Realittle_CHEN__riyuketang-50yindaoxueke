@@ -22,8 +22,57 @@ $schema: Dialog
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
         - hi, 我是若木娘。咱们又见面了~ 
-        - 今天，我们来学习「あ」行假名。
-        - 本节微课时间：2 min
+        - 今天，我们来学习「あ」行假名
+        - |
+          下面，就来预览一下今天要学习的假名吧
+
+          <table>
+          <tr>
+            <td><strong>罗马音</strong></td>
+            <td><strong>平假名</strong></td>
+            <td><strong>片假名</strong></td>
+            <td align="middle"><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><strong>a</strong></td>
+            <td>あ</td>
+            <td>ア</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=あ&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>i</strong></td>
+            <td>い</td>
+            <td>イ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=い&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>u</strong></td>
+            <td>う</td>
+            <td>ウ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=う&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>e</strong></td>
+            <td>え</td>
+            <td>エ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=え&le=jap&type=2" controls/></td>
+          </tr>          
+
+          <tr>
+            <td><strong>o</strong></td>
+            <td>お</td>
+            <td>オ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=お&le=jap&type=2" controls/></td>
+          </tr> 
+          </table>
+
+        - 本节微课时间：10 min
+    
+    - 旁白: 本示例仅试学假名「あ」，实际时间【2 min】
 
     - 发言:
         谁: 我  #人物一定要对应上方人物列表中的人物
@@ -238,7 +287,55 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-          - 至此，这一行的假名你已经全部学完，是时候检验你的学习成果了
+        - 至此，这一行的假名你已经全部学完，是时候检验你的学习成果了
+        - 在此之前，我们来通过下方的表格，回顾一下今天学习的5个假名吧
+        - |
+          <table>
+          <tr>
+            <td><strong>罗马音</strong></td>
+            <td><strong>平假名</strong></td>
+            <td><strong>片假名</strong></td>
+            <td align="middle"><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><strong>a</strong></td>
+            <td>あ</td>
+            <td>ア</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=あ&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>i</strong></td>
+            <td>い</td>
+            <td>イ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=い&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>u</strong></td>
+            <td>う</td>
+            <td>ウ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=う&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>e</strong></td>
+            <td>え</td>
+            <td>エ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=え&le=jap&type=2" controls/></td>
+          </tr>          
+
+          <tr>
+            <td><strong>o</strong></td>
+            <td>お</td>
+            <td>オ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=お&le=jap&type=2" controls/></td>
+          </tr> 
+          </table>
+
+        - 测试即将开始~请系好安全带，准备出发！
+
     - 大纲:
         标题: 2.「あ」行测试
         等级: 1
