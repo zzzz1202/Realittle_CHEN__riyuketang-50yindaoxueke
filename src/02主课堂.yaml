@@ -141,7 +141,7 @@ $schema: Dialog
           <audio id="に" src="https://dict.youdao.com/dictvoice?audio=に&le=jap&type=2"/>
           <audio id="なりたい" src="https://dict.youdao.com/dictvoice?audio=なりたい&le=jap&type=2"/>
 
-          在日文中，汉字也会有自己的假名注音。一般来说，假名会标注在汉字上方：
+          在日文中，汉字也会有自己的假名注音。如需在行文中标注假名，通常会标在汉字上方：
           - <div>
             <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
             <span onclick="が.play()"><u>が</u></span>
