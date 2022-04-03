@@ -54,9 +54,10 @@ $schema: Dialog
 
           - <strong><div onclick="皆さん_こんにちは.play()"><u>皆さん、こんにちは～</u></div></strong>
 
-          PS：点击有下划线的日文，可收听其音频（下同）    
+          PS：点击有下划线的日文，可收听其音频（下同）
 
         - 接下来的几天，我将带你们入门日语
+
         - 在学习50音之前，我会简单介绍一些概念，比如日语的书写形式，到发音形式，从而让你大致了解日语~
         - 在这节导学课中，如果听到一些不懂的概念时，不用太担心，我们会在后面的课程中不断渗透。
         
@@ -126,8 +127,8 @@ $schema: Dialog
         说:
         - 假名是日文拿来进行注音的字符，就跟我们的汉语拼音一样
         - |
-          【仮名<u onclick="仮名.play()" style="color:red">（かな）</u>】
-          【漢字<u onclick="漢字.play()" style="color:red">（かんじ）</u>】
+          【仮名<button><u onclick="仮名.play()" style="color:red">（かな）</u></button>】
+          【漢字<button><u onclick="漢字.play()" style="color:red">（かんじ）</u></button>】
 
           刚刚你也看到了，上面展示的这两个词中，它们的发音正是括号内的假名
 
@@ -143,11 +144,11 @@ $schema: Dialog
 
           在日文中，汉字也会有自己的假名注音。如需在行文中标注假名，通常会标在汉字上方：
           - <div>
-            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
-            <span onclick="が.play()"><u>が</u></span>
-            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby>
-            <span onclick="に.play()"><u>に</u></span>
-            <span onclick="なりたい.play()"><u>なりたい</u></span>
+            <button><ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby></button>
+            <button><span onclick="が.play()"><u>が</u></span></button>
+            <button><ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby></button>
+            <button><span onclick="に.play()"><u>に</u></span></button>
+            <button><span onclick="なりたい.play()"><u>なりたい</u></span></button>
             </div>
 
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
@@ -167,22 +168,22 @@ $schema: Dialog
           </tr>
 
           <tr>
-            <td onclick="言語.play()" style="font-size:20px"><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></td>
+            <td onclick="言語.play()" style="font-size:20px"><button><div><ruby><rb>言<strong style="color:red">語</strong></rb><rt>げん<strong style="color:red">ご</strong></rt></ruby></div></button></td>
             <td>语言</td>
           </tr>
 
           <tr>
-            <td onclick="日本語.play()" style="font-size:20px"><div><ruby><rb>日本<strong style="color:red">語</strong></rb><rt>にほん<strong style="color:red">ご</strong></rt></ruby></div></td>
+            <td onclick="日本語.play()" style="font-size:20px"><button><div><ruby><rb>日本<strong style="color:red">語</strong></rb><rt>にほん<strong style="color:red">ご</strong></rt></ruby></div></button></td>
             <td>日语</td>
           </tr>
 
           <tr>
-            <td onclick="以上.play()" style="font-size:20px"><div><ruby><rb>以<strong style="color:red">上</strong></rb><rt>い<strong style="color:red">じょう</strong></rt></ruby></div></td>
+            <td onclick="以上.play()" style="font-size:20px"><button><div><ruby><rb>以<strong style="color:red">上</strong></rb><rt>い<strong style="color:red">じょう</strong></rt></ruby></div></button></td>
             <td>以上</td>
           </tr>
           
           <tr>
-            <td onclick="上手.play()" style="font-size:20px"><div><ruby><rb><strong style="color:red">上</strong>手</rb><rt><strong style="color:red">じょう</strong>ず</rt></ruby></div></td>
+            <td onclick="上手.play()" style="font-size:20px"><button><div><ruby><rb><strong style="color:red">上</strong>手</rb><rt><strong style="color:red">じょう</strong>ず</rt></ruby></div></button></td>
             <td>精通</td>
           </tr>
           </table>
@@ -217,11 +218,11 @@ $schema: Dialog
         - |
           hhh你可以通过查阅字典看读音，或者说通过汉字上方标注的假名来读就好~
           - <div>
-            <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
-            <span onclick="が.play()"><u>が</u></span>
-            <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby>
-            <span onclick="に.play()"><u>に</u></span>
-            <span onclick="なりたい.play()"><u>なりたい</u></span>
+            <button><ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby></button>
+            <button><span onclick="が.play()"><u>が</u></span></button>
+            <button><ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby></button>
+            <button><span onclick="に.play()"><u>に</u></span></button>
+            <button><span onclick="なりたい.play()"><u>なりたい</u></span></button>
             </div>
 
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
@@ -327,13 +328,13 @@ $schema: Dialog
 
           <tr>
             <td>朝</td>
-            <td onclick="あさ.play()"><strong><div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div></strong></td>
+            <td onclick="あさ.play()"><button><strong><div><ruby><rb>あ</rb><rt>—┒</rt></ruby>さ</div></strong></button></td>
             <td>早上</td>
           </tr>
 
           <tr>
             <td>新しい</td>
-            <td onclick="あたらしい.play()"><strong><div>あ <ruby><rb>たらし</rb><rt>—————┒</rt></ruby> い</div></strong></td>
+            <td onclick="あたらしい.play()"><button><strong><div>あ <ruby><rb>たらし</rb><rt>—————┒</rt></ruby> い</div></strong></button></td>
             <td>新的</td>
           </tr>
 
@@ -502,24 +503,24 @@ $schema: Dialog
 
         - 说回片假名——除了表强调，它更多是表示外来语。
         - |
-          比如英语中的【ice cream】，引入日语时会取相近的读音，并用片假名表示
-          <table>
-          <tr>
-                <td style="font-size:20px"><div><ruby><rb>ice</rb><rt><strong style="color:red">ア</strong>イス</rt></ruby><ruby><rb>cream</rb><rt>クリーム</rt></ruby></div></td>
+          <audio id="アイスクリーム" src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0&salt=1647946217829&sign=AAB31EEFCF9BCB977637729E974C30EB&appKey=2423360539ba5632&langType=auto&speed=1&.mp3"/>
+          <audio id="ice_cream" src="https://dict.youdao.com/dictvoice?audio=icecream&le=en&type=2"/>
 
-                <td style="font-size:20px"><div class="line"><span class="morpheme"><ruby><strong style="color:red">ア</strong>イス<rp>[</rp><rt><strong style="color:red">a</strong> i su</rt><rp>]</rp></ruby></span>
-                <span class="morpheme"><ruby>クリーム<rp>[</rp><rt>ku ri- mu</rt><rp>]</rp></ruby></span>
-                </div>
-                </td>
+          比如英语中的【<button onclick="ice_cream.play()"><u>ice cream</u></button>】（雪糕），引入日语时会取相近的读音，并用片假名表示
+          <button onclick="アイスクリーム.play()">
 
-                <td>雪糕</td>
-                <td><audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0&salt=1647946217829&sign=AAB31EEFCF9BCB977637729E974C30EB&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls/></td>
-            </tr>
+          <div style="font-size:20px">
+          <ruby><rb>ice</rb><rt><strong style="color:red">ア</strong>イス</rt></ruby>
+          <ruby><rb>cream</rb><rt>クリーム</rt></ruby>
+          </div>
 
-          </table>
+          <div style="font-size:20px">
+          <span class="morpheme"><ruby><strong style="color:red">ア</strong>イス<rp>[</rp><rt><strong style="color:red">a</strong> i su</rt><rp>]</rp></ruby></span>
+          <span class="morpheme"><ruby>クリーム<rp>[</rp><rt>ku ri- mu</rt><rp>]</rp></ruby></span>
+          </div>
 
-          - ***为了更好的效果，请使用电脑端***
-          - 若使用手机端，请打开**横屏模式**
+          </button>
+
 
         - 其实，大量的外来语已经变成了日语的一部分。在用日语交流的时候，用到的词汇20%~30%都是外来语。
         - 所以，如果有一定的英语基础，那么这些外来语也能触类旁通噢
