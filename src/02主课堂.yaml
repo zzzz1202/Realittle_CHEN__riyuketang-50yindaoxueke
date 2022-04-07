@@ -237,7 +237,7 @@ $schema: Dialog
         说:
         - |
           当然可以，就像这样：
-          - にほんごがじょうずになりたい！
+          - <strong style="color:red">にほんご</strong>が<strong style="color:red">じょうず</strong>になりたい！
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
     - 发言:
@@ -409,8 +409,19 @@ $schema: Dialog
 
         - |
           - 日本語が上手になりたい
-          - <div>に<ruby><rb>ほんごが</rb><rt>——————┒</rt></ruby>じょ<ruby><rb>うず</rb><rt>——┒</rt></ruby>にな<ruby><rb>りた</rb><rt>——┒</rt></ruby>い！</div>
-          - <div>ni <ruby><rb>ho n go ga</rb><rt>——————┒</rt></ruby> jo <ruby><rb>u zu</rb><rt>———┒</rt></ruby> ni na <ruby><rb>ri ta</rb><rt>——┒</rt></ruby> i</div>
+          - <div>
+          に
+          <ruby><rb>ほんご<strong style="color:red">が</strong></rb><rt>——————┒</rt></ruby>
+          じょ
+          <ruby><rb>うず</rb><rt>——┒</rt></ruby>
+          <strong style="color:red">に</strong>
+          な<ruby><rb>りた</rb><rt>——┒</rt></ruby>い！
+          </div>
+
+          - <div>ni <ruby><rb>ho n go ga</rb><rt>——————┒</rt></ruby>
+           jo <ruby><rb>u zu</rb><rt>———┒</rt></ruby>
+            ni na <ruby><rb>ri ta</rb><rt>——┒</rt></ruby> i</div>
+
           - <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
         - 这句话里面，【日本語】的数字式为 ⓪ ，它后面接了助词【が】(ga)，所以【が】发高音
