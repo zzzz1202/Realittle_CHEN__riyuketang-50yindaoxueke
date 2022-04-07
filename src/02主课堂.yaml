@@ -772,9 +772,9 @@ $schema: Dialog
         - |          
           在片假名中，长音用「ー」表示
           <div><ruby><rb>ビル</rb><rt>bi ru</rt>（大厦）</div>
-          <div><audio src="https://dict.youdao.com/dictvoice?audio=学校&le=jap&type=2" controls/></div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=ビル&le=jap&type=2" controls/></div>
           <div><ruby><rb>ビール</rb><rt>bi i ru</rt>（啤酒）</div>
-          <div><audio src="https://dict.youdao.com/dictvoice?audio=チャット&le=jap&type=2" controls/></div>
+          <div><audio src="https://dict.youdao.com/dictvoice?audio=ビール&le=jap&type=2" controls/></div>
         - 其实，还有稍微复杂一点的长音形式，具体会在【あ】行课件讲解。
 
 
