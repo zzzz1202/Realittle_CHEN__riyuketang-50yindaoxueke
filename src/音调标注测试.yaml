@@ -18,7 +18,7 @@ $schema: Dialog
         说:
         - 欢迎来到【日语音调标注测试】~本次测试共6道单选
         - |
-          #### 第1题：日语单词【雨】的数字式为①，请选出正确的【画线式】
+          #### 第1题：「雨」(<ruby><rb>あめ</rb><rt>a me</rt></ruby>)的数字式为①，请选出正确的【画线式】
           - <div>A.あ<ruby><rb>め</rb><rt>—┒</rt></ruby>（“—┒”在【め】上方）</div>
           - <div>B.<ruby><rb>あ</rb><rt>—┒</rt></ruby>め（“—┒”在【あ】上方）</div>
           - <div>C.あ<ruby><rb>め</rb><rt>——</rt></ruby>（“——”在【め】上方）</div>
@@ -39,8 +39,10 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |         
-          #### 第2题：日语单词「時計」的画线式如下，请选出正确的【数字式】
+          #### 第2题：「時計」(<ruby><rb>とけい</rb><rt>to ke i</rt></ruby>)的画线式如下，请选出正确的【数字式】
           - <div>と<ruby><rb>けい</rb><rt>———</rt></ruby></div>
+          <audio src="https://dict.youdao.com/dictvoice?audio=時計&le=jap&type=2" controls/>
+
           ***中文含义：时钟***
           
     - 问卷:
@@ -61,8 +63,9 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |         
-          #### 第3题：听音频，选出日语单词「ケーキ」的数字式
+          #### 第3题：听音频，选出「<ruby><rb>ケーキ</rb><rt>ke e ki</rt></ruby>」的数字式
           - <audio src="https://dict.youdao.com/dictvoice?audio=ケーキ&le=jap&type=2" controls/>
+          
           ***中文含义：蛋糕***
           
     - 问卷:
@@ -82,7 +85,7 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |         
-          #### 第4题：听音频，选出日语单词「刺身」(さしみ)的数字式
+          #### 第4题：听音频，选出日语单词「刺身」(<ruby><rb>さしみ</rb><rt>sa shi mi</rt></ruby>)的数字式
           - <audio src="https://dict.youdao.com/dictvoice?audio=刺身&le=jap&type=2" controls/>
 
     - 问卷:
@@ -104,17 +107,21 @@ $schema: Dialog
           <audio id="わ" src="https://dict.youdao.com/dictvoice?audio=わ&le=jap&type=2"/>
           <audio id="パソコン" src="https://dict.youdao.com/dictvoice?audio=パソコン&le=jap&type=2"/>
           <audio id="明日" src="https://dict.youdao.com/dictvoice?audio=明日&le=jap&type=2"/>
+          <audio id="パソコンはどこですか" src="https://dict.youdao.com/dictvoice?audio=パソコンは、どこですか&le=jap&type=2"/>
+          <audio id="明日は何曜日ですか" src="https://dict.youdao.com/dictvoice?audio=明日は、何曜日ですか&le=jap&type=2"/>
+
+
 
           #### 第5题：听音频，选出数字式为⓪的单词
-          1. <button><u onclick="パソコン.play()">パソコン</u></button>
-          > パソコン<strong style="color:red">は</strong>どこですか (电脑在哪里？)
-          > <audio src="https://dict.youdao.com/dictvoice?audio=パソコンは、どこですか&le=jap&type=2" controls/>
+          1.<button><u onclick="パソコン.play()"><ruby><rb>パソコン</rb><rt>pa so ko n</rt></ruby></u></button>
+          - パソコン<strong style="color:red">は</strong>どこですか (电脑在哪里？)
+          - <audio src="https://dict.youdao.com/dictvoice?audio=パソコンは、どこですか&le=jap&type=2" controls/>
 
-          2. <button><u onclick="明日.play()">明日</u></button>
-          > 明日<strong style="color:red">は</strong>何曜日ですか (明天星期几？)
-          > <audio src="https://dict.youdao.com/dictvoice?audio=明日は、何曜日ですか&le=jap&type=2" controls/>
+          2.<button><u onclick="明日.play()">明日(<ruby><rb>あした</rb><rt>a shi ta</rt></ruby>)</u></button>
+          - <div><ruby><rb>明日</rb><rt>あした</rt></ruby><strong style="color:red">は</strong>何曜日ですか (明天星期几？)</div>
+          - <audio src="https://dict.youdao.com/dictvoice?audio=明日は、何曜日ですか&le=jap&type=2" controls/>
 
-          ***提示：这两个单词，后面都接助词<button><u style="color:red" onclick="わ.play()">「は」</u></button>***
+          ***提示：这两个单词，后面都接助词「<button><u onclick="わ.play()"><em><strong style="color:red">は</strong></em></u></button>」***
 
     - 问卷:
         类型: 单选
@@ -131,5 +138,3 @@ $schema: Dialog
         谁: 若木娘
         说:
           - ok，小测结束，点击enter回到主界面~
-          - https://dict.youdao.com/dictvoice?audio=パソコンは、どこですか&le=jap&type=2
-          - https://dict.youdao.com/dictvoice?audio=明日は、何曜日ですか&le=jap&type=2
