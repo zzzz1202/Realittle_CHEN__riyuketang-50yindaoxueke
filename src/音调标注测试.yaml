@@ -41,6 +41,7 @@ $schema: Dialog
         - |         
           #### 第2题：日语单词「時計」的画线式如下，请选出正确的【数字式】
           - <div>と<ruby><rb>けい</rb><rt>———</rt></ruby></div>
+          ***中文含义：时钟***
           
     - 问卷:
         类型: 单选
@@ -60,12 +61,13 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |         
-          #### 第3题：听音频，选出日语单词「ケーキ」（けえき）的数字式
+          #### 第3题：听音频，选出日语单词「ケーキ」的数字式
           - <audio src="https://dict.youdao.com/dictvoice?audio=ケーキ&le=jap&type=2" controls/>
+          ***中文含义：蛋糕***
           
     - 问卷:
         类型: 单选
-        标题: 3.听音频，选出日语单词「ケーキ」（けえき）的数字式
+        标题: 3.听音频，选出日语单词「ケーキ」的数字式
         选项:
           - A.②
           - B.③
@@ -98,10 +100,32 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - |         
+        - |
+          <audio id="わ" src="https://dict.youdao.com/dictvoice?audio=わ&le=jap&type=2"/>
+          <audio id="パソコン" src="https://dict.youdao.com/dictvoice?audio=パソコン&le=jap&type=2"/>
+          <audio id="明日" src="https://dict.youdao.com/dictvoice?audio=明日&le=jap&type=2"/>
+
           #### 第5题：听音频，选出数字式为⓪的单词
-          - パソコンは、どこですか
-          - <audio src="https://dict.youdao.com/dictvoice?audio=刺身&le=jap&type=2" controls/>
+          1. <button><u onclick="パソコン.play()">パソコン</u></button>
+          > パソコン<strong style="color:red">は</strong>どこですか (电脑在哪里？)
+          > <audio src="https://dict.youdao.com/dictvoice?audio=パソコンは、どこですか&le=jap&type=2" controls/>
+
+          2. <button><u onclick="明日.play()">明日</u></button>
+          > 明日<strong style="color:red">は</strong>何曜日ですか (明天星期几？)
+          > <audio src="https://dict.youdao.com/dictvoice?audio=明日は、何曜日ですか&le=jap&type=2" controls/>
+
+          ***提示：这两个单词，后面都接助词<button><u style="color:red" onclick="わ.play()">「は」</u></button>***
+
+    - 问卷:
+        类型: 单选
+        标题: 5.听音频，选出数字式为⓪的单词
+        选项:
+          - 1. パソコン
+          - 2. 明日
+        答案:
+          - 1. パソコン
+        解析: |
+          「パソコン」后的「は」发了高音，而「明日」没有。故「パソコン」数字式为⓪
 
     - 发言:
         谁: 若木娘
