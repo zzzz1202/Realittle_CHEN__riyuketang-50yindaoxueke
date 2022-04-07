@@ -5,7 +5,7 @@ $schema: Dialog
   
   人物列表:
     - 姓名: 若木娘  #第一个人物昵称
-      地址: https://thirdwx.qlogo.cn/mmopen/vi_32/MuRglQ1K2gXHN6jfHp68NDrqYicUEKfVbhCPSgTOPSV1Wic6zeZXv72YiaaHPNpDDkT95HY1TY6ianiaM1hZgHaXG0A/132
+      地址: https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: 我  #第二个人物昵称
       方向: right   #定位该人物为右侧弹出
@@ -16,7 +16,7 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
-        - 欢迎来到【日语音调标注测试】~本次测试共6道单选
+        - 欢迎来到【日语音调标注测试】~本次测试共5道单选
         - |
           #### 第1题：「雨」(<ruby><rb>あめ</rb><rt>a me</rt></ruby>)的数字式为①，请选出正确的【画线式】
           - <div>A.あ<ruby><rb>め</rb><rt>—┒</rt></ruby>（“—┒”在【め】上方）</div>

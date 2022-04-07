@@ -52,9 +52,9 @@ $schema: Dialog
         
           大家好！我是若木娘~欢迎来到若木AI交互课程！
 
-          - <strong><div onclick="皆さん_こんにちは.play()"><u>皆さん、こんにちは～</u></div></strong>
+          <button><strong><div onclick="皆さん_こんにちは.play()"><u>皆さん、こんにちは～</u></div></strong></button>
 
-          PS：点击有下划线的日文，可收听其音频（下同）
+          ```PS：点击有下划线的日文，可收听其音频（下同）```
 
         - 接下来的几天，我将带你们入门日语
 
@@ -97,7 +97,7 @@ $schema: Dialog
           - <div onclick="日本語が上手になりたい.play()"><u>日本語が上手になりたい！</u></div>
           <audio id="日本語が上手になりたい" src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2"/>
           
-          PS：点击有下划线的日文，可收听其音频（下同） 
+          ```PS：点击有下划线的日文，可收听其音频（下同）``` 
         - 看完之后，说说你对日语的印象？
 
     - 发言:
@@ -378,14 +378,38 @@ $schema: Dialog
           - <div>ni <ruby><rb>ho n go</rb><rt>—————</rt></ruby></div>
           - <audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2" controls/>
 
-          而当数字式为②、③、④……，接在本单词后面的助词发低音
-          数字式⓪和其他的区别在于：画线式标注不含“—┒”符号
 
-        - 可能这讲得比较拗口，下面我拿课程开头的那句话来举个栗子——
+    - 发言:
+        谁: 我
+        说:
+        - 有个问题：【にほんご】有4个音节，从第2个到最后一个音节发高音
+        - 那么它的数字式，是不是也可以写成 ④ 呢？
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - 不行噢，⓪和④是有差别的噢
+
+        - 细心回看一下，⓪和其他数字式还是有区别的，总结起来有两个：
+        - ⓪的画线式标注，是第2个至最后一个音节上方为“———”，且不含“—┒”符号，其他都含“—┒”
+        - 接在数字式⓪的单词后面的助词发高音，而其他数字式不会
+
+    - 发言:
+        谁: 我
+        说:
+        - 所以说，“—┒”的意思应该是：高音到这个音节就截止了，后面不发高音了，对吧？
+        - |
+          那这具体什么意思咧？我还是不太懂
+          > 若木娘：接在数字式⓪的单词后面的助词发高音，而其他数字式不会
+    
+    - 发言:
+        谁: 若木娘
+        说:
+        - 为了方便理解，下面我拿课程开头的那句来举栗子——
 
         - |
           - 日本語が上手になりたい
-          - <div>に<ruby><rb>ほんごが</rb><rt>————┒</rt></ruby>じょ<ruby><rb>うず</rb><rt>——┒</rt></ruby>にな<ruby><rb>りた</rb><rt>——┒</rt></ruby>い！</div>
+          - <div>に<ruby><rb>ほんごが</rb><rt>——————┒</rt></ruby>じょ<ruby><rb>うず</rb><rt>——┒</rt></ruby>にな<ruby><rb>りた</rb><rt>——┒</rt></ruby>い！</div>
           - <div>ni <ruby><rb>ho n go ga</rb><rt>——————┒</rt></ruby> jo <ruby><rb>u zu</rb><rt>———┒</rt></ruby> ni na <ruby><rb>ri ta</rb><rt>——┒</rt></ruby> i</div>
           - <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
 
