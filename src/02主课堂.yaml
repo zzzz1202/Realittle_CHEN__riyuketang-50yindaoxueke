@@ -93,11 +93,69 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |
-          我们来看下面这句日文，它的意思是【想精通日语】——
-          - <div onclick="日本語が上手になりたい.play()"><u>日本語が上手になりたい！</u></div>
-          <audio id="日本語が上手になりたい" src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2"/>
+          我们来看下面这句日文，它的意思是【想精通日语】
+          - **日本語が上手になりたい！**
+
+        - 下面是
+
+        - |
+          <a name="文字入力と音声合成"></a>
+          `1.如需更新音频，请修改输入框文本，确认语种后点【更新】`
+          `2.如需【返回当前进度】，请点enter键`
           
-          ```PS：点击有下划线的日文，可收听其音频（下同）``` 
+          <div>          
+          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語が上手になりたい！"/>
+
+          <button 
+          onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
+          onmouseout="document.getElementById('音声合成ボタン').style='color:black';"
+
+          onclick="            
+            var mojiInput = document.getElementById('文字入力');
+            var mojiValue = mojiInput.value;
+            var lang = mojiInput.lang;
+            var langName = mojiInput.name;
+
+            if (mojiValue != ''){
+            document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
+            音声合成.play();
+            document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
+            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
+
+            }else{
+              alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');
+            }">
+
+          <strong id="音声合成ボタン">【<u>更新</u>】</strong>
+          </button>
+
+          </div>
+
+          - <p id="文字出力"><em>当前音频：无</em></p>
+          
+          <audio id="音声合成" controls autoplay/>
+
+          <form>
+              <label>请选择语种：</label>
+              <select id="get_lang" onchange="
+                  var selectValue = this.options[this.options.selectedIndex].value; 
+                  var selectText = this.options[this.options.selectedIndex].text;
+                  var mojiInput = document.getElementById('文字入力');
+                  mojiInput.lang = selectValue;
+                  mojiInput.name = selectText;
+                  mojiInput.placeholder = '请输入语种：' + selectText;">
+                <option value="jp" selected>日本語</option>
+                <option value="cn">中文</option>
+                <option value="en">English</option>
+                <option value="ru">Русский язык</option>
+                <option value="kr">한국어</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+                <option value="es">Español</option>
+              </select>
+          </form>
+
+
         - 看完之后，说说你对日语的印象？
 
     - 发言:
@@ -238,7 +296,20 @@ $schema: Dialog
         - |
           当然可以，就像这样：
           - <strong style="color:red">にほんご</strong>が<strong style="color:red">じょうず</strong>になりたい！
-          <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
+          <div>
+          不信的话，<a href="#文字入力と音声合成" onclick="
+
+            var mojiInput = document.getElementById('文字入力');
+            mojiInput.value = 'にほんごがじょうずになりたい！';
+            mojiInput.lang = 'jp';
+            mojiInput.name = '日本語'; 
+            mojiInput.placeholder = '请输入语种：' + mojiInput.name;
+            alert('已跳转至【语音合成】处\n\n直接点【更新】键即可播放：\n'+ mojiInput.value);
+            var get_lang = document.getElementById('get_lang');
+            get_lang.options[0].selected = true;
+          ">
+          点我回到【语音合成】
+          </a>，回去听一听~</div>
 
     - 发言:
         谁: 你
@@ -426,6 +497,7 @@ $schema: Dialog
 
         - 这句话里面，【日本語】的数字式为 ⓪ ，它后面接了助词【が】(ga)，所以【が】发高音
         - 而【上手】的数字式为 ③ ，它后面接了助词【に】(ni)，所以【に】发低音
+
         - 上面只是介绍有关音调的概念，像助词这些到后面才会涉及，不要求你现在记，所以不用担心
       
         - 现在我们来做一个测试吧，巩固一下上面的知识吧！
