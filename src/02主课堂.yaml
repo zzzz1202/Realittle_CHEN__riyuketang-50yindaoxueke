@@ -297,7 +297,7 @@ $schema: Dialog
           当然可以，就像这样：
           - <strong style="color:red">にほんご</strong>が<strong style="color:red">じょうず</strong>になりたい！
           <div>
-          不信的话，<a href="#文字入力と音声合成" onclick="
+          你可以<a href="#文字入力と音声合成" onclick="
 
             var mojiInput = document.getElementById('文字入力');
             mojiInput.value = 'にほんごがじょうずになりたい！';
@@ -309,7 +309,7 @@ $schema: Dialog
             get_lang.options[0].selected = true;
           ">
           点我回到【语音合成】
-          </a>，回去听一听~</div>
+          </a>去听一听~</div>
 
     - 发言:
         谁: 你
