@@ -691,6 +691,10 @@ $schema: Dialog
           - 嗯嗯~对了，感觉日语不可能只有这么些音吧
           - 汉语声母就有23个，那日语的辅音怎么只有9个……
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/e582cfb7/moegKMhkt7IELZcdZBQYZ.webp.png
+        更大自适应尺寸: 是
+
     - 发言:
         谁: 若木娘
         说:
@@ -767,8 +771,57 @@ $schema: Dialog
 
           - 虽然还有浊音要学，但只要掌握【清/浊音】的概念和规律，浊音其实不再需要刻意记啦~
 
-        - 当然，现在只是介绍一下，不理解它也没关系，后面的课程我们会逐步渗透
-    
+        - |
+          为了让你更好地记忆，下面我会拿两个假名举例：
+          <table>
+          <tr>
+            <td><strong>罗马音</strong></td>
+            <td><strong>平假名</strong></td>
+            <td><strong>片假名</strong></td>
+            <td align="middle"><strong>音频</strong></td>
+          </tr>
+
+          <tr>
+            <td><strong>ze</strong></td>
+            <td>ぜ</td>
+            <td>ゼ</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=ぜ&le=jap&type=2" controls/></td>
+          </tr>
+
+          <tr>
+            <td><strong>to</strong></td>
+            <td>と</td>
+            <td>ト</td>
+            <td><audio src="https://dict.youdao.com/dictvoice?audio=と&le=jap&type=2" controls/></td>
+          </tr>
+
+          </table>
+
+        - 现在，请选出上述两个假名对应的【清/浊音】
+
+    - 问卷:
+        类型: 单选
+        标题: 请选出「と」的【浊音】
+        选项:
+          - A. mo
+          - B. to
+          - C. ko
+          - D. do
+        答案:
+          - D. do   
+
+    - 问卷:
+        类型: 单选
+        标题: 请选出「ぜ」的【清音】
+        选项:
+          - A. se
+          - B. te
+          - C. ne
+          - D. ke
+        答案:
+          - A. se 
+
+
     - 发言:
         谁: 我
         说:
