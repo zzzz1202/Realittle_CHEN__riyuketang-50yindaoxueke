@@ -117,14 +117,14 @@ $schema: Dialog
             var lang = mojiInput.lang;
             var langName = mojiInput.name;
             var audioOutput = document.getElementById('音声合成')
-            var enterKey = document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0];
-
+            var enterKeyMobile = document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0];
+            var enterKeyPC = document.getElementsByClassName('flex items-center justify-center h-full')[0];
             if (mojiValue != ''){
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
             document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
-            audioOutput.oncanplaythrough = function(){enterKey.style='{display:block;align:center}';};
+            audioOutput.oncanplaythrough = function(){enterKeyMobile.style='{display:block;align:center}'; enterKeyPC.style='{display:block;align:center}';};
 
             }else{
               alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');
@@ -138,8 +138,13 @@ $schema: Dialog
           - <p id="文字出力"><em>当前音频：无</em></p>
           
           <audio id="音声合成" src="https://dict.youdao.com/dictvoice?audio=%E8%AF%B7%E5%9C%A8%E8%BE%93%E5%85%A5%E6%A1%86%E5%86%85%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%EF%BC%8C%E7%82%B9%E5%87%BB%E6%9B%B4%E6%96%B0%E9%94%AE&le=cn&type=2"
-          onprogress="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';" 
-          oncanplaythrough="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';"
+          onprogress="
+          document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
+          document.getElementsByClassName('flex items-center justify-center h-full')[0].style.display='none';" 
+
+          oncanplaythrough="
+          document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
+          document.getElementsByClassName('flex items-center justify-center h-full')[0].style.display='none';"
           controls autoplay/>
 
           <form>
