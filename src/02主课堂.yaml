@@ -95,7 +95,9 @@ $schema: Dialog
         - |
           我们来看下面这句日文，它的意思是【想精通日语】
 
-          - **日本語が上手になりたい！**
+          ```markdown
+          日本語が上手になりたい！
+          ```
 
         - |
           <a name="文字入力と音声合成"></a>
@@ -103,7 +105,7 @@ $schema: Dialog
           `2.如需【返回当前进度】，请点enter键`
           
           <div>          
-          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語が上手になりたい！"/>
+          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value=""/>
 
           <button 
           onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
