@@ -94,10 +94,8 @@ $schema: Dialog
         说:
         - |
           我们来看下面这句日文，它的意思是【想精通日语】
-
-          ```markdown
-          日本語が上手になりたい！
-          ```
+         
+          - **日本語が上手になりたい！**
 
         - |
           <a name="文字入力と音声合成"></a>
@@ -138,7 +136,7 @@ $schema: Dialog
           - <p id="文字出力"><em>当前音频：无</em></p>
 
           <div>
-          
+
           <audio id="音声合成" src="https://dict.youdao.com/dictvoice?audio=%E8%AF%B7%E5%9C%A8%E8%BE%93%E5%85%A5%E6%A1%86%E5%86%85%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%EF%BC%8C%E7%82%B9%E5%87%BB%E6%9B%B4%E6%96%B0%E9%94%AE&le=cn&type=2"
           onprogress="
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
