@@ -121,7 +121,7 @@ $schema: Dialog
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
-            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
+            
             audioOutput.oncanplaythrough = function(){enterKeyMobile.style='{display:block;align:center}'; enterKeyPC.style='{display:block;align:center}';};
 
             }else{
@@ -139,38 +139,45 @@ $schema: Dialog
 
           <audio id="音声合成" src="https://dict.youdao.com/dictvoice?audio=%E8%AF%B7%E5%9C%A8%E8%BE%93%E5%85%A5%E6%A1%86%E5%86%85%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%EF%BC%8C%E7%82%B9%E5%87%BB%E6%9B%B4%E6%96%B0%E9%94%AE&le=cn&type=2"
           onprogress="
+          if (document.getElementById('音声合成の後')){
+            alert('欢迎回来！');
+          }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
-          document.getElementsByClassName('control-warpper')[0].style.display='none';" 
+          document.getElementsByClassName('control-warpper')[0].style.display='none';}" 
 
           oncanplaythrough="
+          if (document.getElementById('音声合成の後')){
+            alert('欢迎回来！');
+          }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
-          document.getElementsByClassName('control-warpper')[0].style.display='none';"
+          document.getElementsByClassName('control-warpper')[0].style.display='none';}"
           controls autoplay/>
 
           </div>
 
           <form>
-              <label>请选择语种：</label>
-              <select id="get_lang" onchange="
-                  var selectValue = this.options[this.options.selectedIndex].value; 
-                  var selectText = this.options[this.options.selectedIndex].text;
-                  var mojiInput = document.getElementById('文字入力');
-                  mojiInput.lang = selectValue;
-                  mojiInput.name = selectText;
-                  mojiInput.placeholder = '请输入语种：' + selectText;">
-                <option value="jp" selected>日本語</option>
-                <option value="cn">中文</option>
-                <option value="en">English</option>
-                <option value="ru">Русский язык</option>
-                <option value="kr">한국어</option>
-                <option value="fr">Français</option>
-                <option value="de">Deutsch</option>
-                <option value="es">Español</option>
-              </select>
+            <label>请选择语种：</label>
+            <select id="get_lang" onchange="
+                var selectValue = this.options[this.options.selectedIndex].value; 
+                var selectText = this.options[this.options.selectedIndex].text;
+                var mojiInput = document.getElementById('文字入力');
+                mojiInput.lang = selectValue;
+                mojiInput.name = selectText;
+                mojiInput.placeholder = '请输入语种：' + selectText;">
+              <option value="jp" selected>日本語</option>
+              <option value="cn">中文</option>
+              <option value="en">English</option>
+              <option value="ru">Русский язык</option>
+              <option value="kr">한국어</option>
+              <option value="fr">Français</option>
+              <option value="de">Deutsch</option>
+              <option value="es">Español</option>
+            </select>
           </form>
 
 
-        - 看完之后，说说你对日语的印象？
+        - |
+          <div id="音声合成の後">看完之后，说说你对日语的印象？</div>
 
     - 发言:
         谁: 我
