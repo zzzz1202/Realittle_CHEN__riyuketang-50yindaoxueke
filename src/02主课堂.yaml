@@ -146,6 +146,7 @@ $schema: Dialog
           if (document.getElementById('音声合成の後')){
           }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
+          document.getElementsByClassName('control-warpper')[0].style.display='none';
           }" 
 
           oncanplaythrough="
@@ -153,6 +154,7 @@ $schema: Dialog
           }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
           document.getElementsByClassName('control-warpper')[0].onclick=function(){alert('请点击更新键！')};
+          document.getElementsByClassName('control-warpper')[0].style.display='none';
           }"
           controls autoplay/>
 
@@ -195,6 +197,7 @@ $schema: Dialog
         - |
           刚刚你提到看不懂的画符，就是【假名】，在日语中读作【<u onclick="仮名.play()">仮名（かな）</u>】
           <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=仮名&le=jap&type=2"/>
+          
         - |
           而【汉字】在日语中，读作【<u onclick="漢字.play()">漢字（かんじ）</u>】
           <audio id="漢字" src="https://dict.youdao.com/dictvoice?audio=漢字&le=jap&type=2"/>  
