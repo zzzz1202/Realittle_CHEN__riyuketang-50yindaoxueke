@@ -125,6 +125,7 @@ $schema: Dialog
             audioOutput.oncanplaythrough = function(){
               enterKeyMobile.style='{display:block;align:center}';   
               enterKeyPC.style='{display:block;align:center}';
+              enterKeyPC.onclick=function(){}
               };
 
             }else{
@@ -145,13 +146,13 @@ $schema: Dialog
           if (document.getElementById('音声合成の後')){
           }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
-          document.getElementsByClassName('control-warpper')[0].style.display='none';}" 
+          }" 
 
           oncanplaythrough="
           if (document.getElementById('音声合成の後')){
           }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
-          document.getElementsByClassName('control-warpper')[0].style.display='none';
+          document.getElementsByClassName('control-warpper')[0].onclick=function(){alert('请点击更新键！')};
           }"
           controls autoplay/>
 
