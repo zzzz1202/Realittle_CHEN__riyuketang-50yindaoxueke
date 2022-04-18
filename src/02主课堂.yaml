@@ -122,7 +122,10 @@ $schema: Dialog
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
             
-            audioOutput.oncanplaythrough = function(){enterKeyMobile.style='{display:block;align:center}'; enterKeyPC.style='{display:block;align:center}';};
+            audioOutput.oncanplaythrough = function(){
+              enterKeyMobile.style='{display:block;align:center}';   
+              enterKeyPC.style='{display:block;align:center}';
+              };
 
             }else{
               alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');
@@ -148,7 +151,8 @@ $schema: Dialog
           if (document.getElementById('音声合成の後')){
           }else{
           document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';
-          document.getElementsByClassName('control-warpper')[0].style.display='none';}"
+          document.getElementsByClassName('control-warpper')[0].style.display='none';
+          }"
           controls autoplay/>
 
           </div>
