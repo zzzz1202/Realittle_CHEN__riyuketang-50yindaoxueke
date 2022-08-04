@@ -3,7 +3,7 @@ $schema: Slideshow
 幻灯片:
   标题: 课程导入
   
-  背景颜色: 白 
+  背景颜色: 白
 
   内容:
   
@@ -17,7 +17,7 @@ $schema: Slideshow
             </strong>
             </div></h2>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=日本語クラスへようこそ&le=jap&type=2" controls/ align="center">
+            <audio src="https://dict.youdao.com/dictvoice?audio=日本語クラスへようこそ&le=jp" controls/ align="center">
 
             <点击屏幕可进入下一页>
 
