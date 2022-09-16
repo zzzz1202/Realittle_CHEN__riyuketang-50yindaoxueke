@@ -37,7 +37,7 @@ $schema: Dialog
         说:
         - 大家好！我是若木娘~欢迎来到若木AI交互课程！（每点击屏幕下方enter键，课程就会弹出新的一句） #对话格式
         - |
-          <audio src="https://dict.youdao.com/dictvoice?audio=わたし&le=jp"/>
+          <audio id="" src="https://dict.youdao.com/dictvoice?audio=わたし&le=jp"/>
           <u onclick=""><ruby><rb>私</rb><rt>わたし</rt></ruby></u>
         - 今天，让我来带大家学习50音
         - 不知道你学50音正面临什么困难呢？
