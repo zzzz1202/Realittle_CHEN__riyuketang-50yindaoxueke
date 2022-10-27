@@ -92,6 +92,8 @@ $schema: Dialog
     - 发言:
         谁: 若木娘
         说:
+        - |
+          <ruby> <rb>やめて</rb> <rt>ya me te</rt> </ruby>
 
         - |
           <a name="文字入力と音声合成"></a>
