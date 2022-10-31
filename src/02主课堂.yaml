@@ -48,7 +48,10 @@ $schema: Dialog
         谁: 若木娘  
         说:
         - |
-          <audio id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2"/>
+          <audio id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
+          bgStyle = document.getElementById('dialog-scroller').style;
+          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';
+          "/>
         
           大家好！我是若木娘~欢迎来到若木AI交互课程！
 
@@ -93,7 +96,8 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |
-          <ruby> <rb>やめて</rb> <rt>ya me te</rt> </ruby>
+          我们来看下面这句日文，它的意思是【想精通日语】
+          - **日本語が上手になりたい！**
 
         - |
           <a name="文字入力と音声合成"></a>
@@ -101,7 +105,7 @@ $schema: Dialog
           `2.如需【返回当前进度】，请点enter键`
           
           <div>          
-          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value=""/>
+          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語が上手になりたい！"/>
 
           <button 
           onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
