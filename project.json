@@ -1,7 +1,7 @@
 {
   "name": "日语课堂-50音导学课(内测)",
   "description": "50音课前导学",
-  "version": "1.2.14",
+  "version": "1.2.15",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/e582cfb7/KADVsJ1Oedp9UvMehRpVZ.svg"
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/7oweTIeVazVTTXPrKFDjG.webp.png"
 }
