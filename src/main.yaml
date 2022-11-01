@@ -60,6 +60,7 @@ $schema: Slideshow
           </strong></p></div>
           <audio  id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
             onprogress="
+            こんにちは_日本語クラスへようこそ.pause();
           if(document.getElementById('日本語と中国語')){
             初めまして.pause();
           }else{
@@ -92,6 +93,7 @@ $schema: Slideshow
           </strong></p>
 
           <audio id="日本語と中国語" src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" autoplay onprogress="
+          初めまして.pause();
           if(document.getElementById('仮名覚え')){
             日本語と中国語.pause();
           }else{
@@ -125,6 +127,7 @@ $schema: Slideshow
           </strong></p>
         </div>
           <audio id="仮名覚え" src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" autoplay onprogress="
+          日本語と中国語.pause();
           if(document.getElementById('どうやって')){
             仮名覚え.pause();
           }else{
@@ -157,7 +160,8 @@ $schema: Slideshow
           </strong></p>
           </div>
           
-           <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="
+          <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="
+          仮名覚え.pause();
           if(document.getElementById('いま_始めましょう')){
             どうやって.pause();
           }else{
