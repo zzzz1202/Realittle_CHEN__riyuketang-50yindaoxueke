@@ -60,8 +60,11 @@ $schema: Slideshow
           </strong></p></div>
           <audio  id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
             onprogress="
+          if(document.getElementById('日本語と中国語')){
+            初めまして.pause();
+          }else{
             初めまして.play();
-            こんにちは_日本語クラスへようこそ.pause()"/>
+          }"/>
        </div>
        <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="70%" width="70%" />
 
@@ -89,8 +92,11 @@ $schema: Slideshow
           </strong></p>
 
           <audio id="日本語と中国語" src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" autoplay onprogress="
-          日本語と中国語.play();
-          初めまして.pause();
+          if(document.getElementById('仮名覚え')){
+            日本語と中国語.pause();
+          }else{
+            日本語と中国語.play();
+          }
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';"/>
        </div>
@@ -119,8 +125,11 @@ $schema: Slideshow
           </strong></p>
         </div>
           <audio id="仮名覚え" src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" autoplay onprogress="
-          仮名覚え.play();
-          日本語と中国語.pause();"/>
+          if(document.getElementById('どうやって')){
+            仮名覚え.pause();
+          }else{
+            仮名覚え.play();
+          };"/>
         </div>
             
 
@@ -149,8 +158,11 @@ $schema: Slideshow
           </div>
           
            <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="
+          if(document.getElementById('いま_始めましょう')){
+            どうやって.pause();
+          }else{
             どうやって.play();
-            仮名覚え.pause();"/> 
+          }"/> 
           </div>
           <img src="https://static.cleword.cn/uploads/e582cfb7/4XyE8zVz_D021FdGxQGde.webp.png" height="100%" width="100%" />
 
