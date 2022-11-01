@@ -153,9 +153,8 @@ $schema: Slideshow
     - 文本: |
 
         <div>
-        <img src="https://static.cleword.cn/uploads/e582cfb7/mfPrIDVCLXS1qdoaNLqdu.webp.gif" height="100%" width="125%"/>
+        <img src="https://static.cleword.cn/uploads/e582cfb7/RO4no8Cl5JEn732qLDL1p.webp.gif" height="100%" width="125%"/>
         <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
-          <h3>点击这里，跟我一起了解吧！</h3>
           <strong>
             <ruby><rb>今</rb><rt>i ma</rt></ruby>
             、
@@ -163,6 +162,7 @@ $schema: Slideshow
             <ruby><rb>ましょう</rb><rt>ma sho u</rt></ruby>
           </strong>
             ～
+          <h3>点击这里，跟我一起了解吧！</h3>
         </div>
         </div>
 
