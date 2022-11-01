@@ -53,7 +53,7 @@ $schema: Slideshow
             <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
             <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
           </strong></p></div>
-          <audio autoplay id="初めまして" controls src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
+          <audio autoplay id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
             onprogress="こんにちは_日本語クラスへようこそ.pause()"/>
        </div>
 
