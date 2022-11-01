@@ -31,7 +31,11 @@ $schema: Slideshow
        </div>
 
        <audio id="こんにちは_日本語クラスへようこそ" src="https://dict.youdao.com/dictvoice?audio=こんにちは～日本語クラスへようこそ&le=jp" onprogress="
-          こんにちは_日本語クラスへようこそ.play();
+          if(document.getElementById('初めまして')){
+            こんにちは_日本語クラスへようこそ.pause();
+          }else{
+            こんにちは_日本語クラスへようこそ.play();
+          }
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';"/>
 
