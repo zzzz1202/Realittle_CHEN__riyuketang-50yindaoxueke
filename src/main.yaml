@@ -30,7 +30,7 @@ $schema: Slideshow
           <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="60%" width="60%" />
        </div>
 
-       <audio id="こんにちは_日本語クラスへようこそ" src="https://dict.youdao.com/dictvoice?audio=こんにちは～日本語クラスへようこそ&le=jp" autoplay controls onprogress="
+       <audio id="こんにちは_日本語クラスへようこそ" src="https://dict.youdao.com/dictvoice?audio=こんにちは～日本語クラスへようこそ&le=jp" onprogress="
           document.getElementById('こんにちは_日本語クラスへようこそ').play();
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';"/>
@@ -53,8 +53,10 @@ $schema: Slideshow
             <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
             <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
           </strong></p></div>
-          <audio autoplay id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
-            onprogress="こんにちは_日本語クラスへようこそ.pause()"/>
+          <audio  id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
+            onprogress="
+            初めまして.play();
+            こんにちは_日本語クラスへようこそ.pause()"/>
        </div>
 
     - 文本: |
