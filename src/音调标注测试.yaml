@@ -22,6 +22,7 @@ $schema: Dialog
           - <div>A.あ<ruby><rb>め</rb><rt>—┒</rt></ruby>（“—┒”在【め】上方）</div>
           - <div>B.<ruby><rb>あ</rb><rt>—┒</rt></ruby>め（“—┒”在【あ】上方）</div>
           - <div>C.あ<ruby><rb>め</rb><rt>——</rt></ruby>（“——”在【め】上方）</div>
+          
 
     - 问卷:
         类型: 单选
@@ -41,7 +42,7 @@ $schema: Dialog
         - |         
           #### 第2题：「時計」(<ruby><rb>とけい</rb><rt>to ke i</rt></ruby>)的画线式如下，请选出正确的【数字式】
           - <div>と<ruby><rb>けい</rb><rt>———</rt></ruby></div>
-          <audio src="https://dict.youdao.com/dictvoice?audio=時計&le=jap&type=2" controls/>
+          <audio id="時計" src="https://dict.youdao.com/dictvoice?audio=時計&le=jap&type=2" onprogress="時計.play();" controls/>
 
           ***中文含义：时钟***
           
@@ -63,7 +64,7 @@ $schema: Dialog
         说:
         - |         
           #### 第3题：听音频，选出「<ruby><rb>ケーキ</rb><rt>ke e ki</rt></ruby>」的数字式
-          - <audio src="https://dict.youdao.com/dictvoice?audio=ケーキ&le=jap&type=2" controls/>
+          - <audio id="ケーキ" onprogress="ケーキ.play();" src="https://dict.youdao.com/dictvoice?audio=ケーキ&le=jap&type=2" controls/>
           
           ***中文含义：蛋糕***
           
@@ -85,7 +86,7 @@ $schema: Dialog
         说:
         - |         
           #### 第4题：听音频，选出日语单词「刺身」(<ruby><rb>さしみ</rb><rt>sa shi mi</rt></ruby>)的数字式
-          - <audio src="https://dict.youdao.com/dictvoice?audio=刺身&le=jap&type=2" controls/>
+          - <audio id="刺身" oncanplaythrough="刺身.play();" src="https://dict.youdao.com/dictvoice?audio=刺身&le=jap&type=2" controls/>
 
     - 问卷:
         类型: 单选
