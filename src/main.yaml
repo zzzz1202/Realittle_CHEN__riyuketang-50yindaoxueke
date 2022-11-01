@@ -38,14 +38,15 @@ $schema: Slideshow
     - 文本: |
 
        ##角色：学生（<ruby><rb>がくせい</rb><rt>ga ku se i</rt></ruby>）
+       #　
 
        <div>
-        <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
         <div style="
         background-color: #ffffff!important;
         padding: 14px;border-left: 6px solid #ccc!important;
-        border-color: #2196F3!important;"> 你好你好~初来乍到，请多多指教~
-       <p><strong>
+        border-color: #2196F3!important;"> 
+        你好你好~初来乍到，请多多指教~
+        <p><strong>
             <ruby><rb>はじめまして</rb><rt>ha ji me ma shi te</rt></ruby>
             、
             <ruby><rb>どうぞ</rb><rt>do u zo</rt></ruby>
@@ -58,6 +59,7 @@ $schema: Slideshow
             初めまして.play();
             こんにちは_日本語クラスへようこそ.pause()"/>
        </div>
+       <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="70%" width="70%" />
 
     - 文本: |
        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
