@@ -120,8 +120,9 @@ $schema: Dialog
             var enterKeyMobile = document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0];
             var enterKeyPC = document.getElementsByClassName('control-warpper')[0];
             if (mojiValue != ''){
-            document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
-            音声合成.play();
+            tts_output = document.getElementById('音声合成');
+            tts_output.src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
+            tts_output.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
             
             audioOutput.oncanplaythrough = function(){
