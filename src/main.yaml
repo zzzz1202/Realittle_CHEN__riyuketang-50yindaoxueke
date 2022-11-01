@@ -6,65 +6,126 @@ $schema: Slideshow
   背景颜色: 白
 
   内容:
-  
-      - 文本: |
-            ##欢迎来到日语课堂！
-            <h2><div><strong>
+    - 文本: |
+       # 50音导学课
+       ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+
+       <div>
+       
+       <div style="
+        padding:14px; 
+        border-color: #2196F3;
+        border-width: 6px; 
+        background-color: white; 
+        border-radius: 50px!important;
+        "> 你好呀，欢迎来到学习课堂！
+          <p><strong>
+            <ruby><rb>こんにちは</rb><rt>ko n ni chi wa</rt></ruby>
+            ！
             <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
             <ruby><rb>クラス</rb><rt>ku ra su</rt></ruby>
             <ruby><rb>へ</rb><rt>he</rt></ruby>
-            <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>
-            </strong>
-            </div></h2>
+            <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>！
+          </strong></p></div>
+          <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="60%" width="60%" />
+       </div>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=日本語クラスへようこそ&le=jp" controls/ align="center">
+       <audio id="こんにちは_日本語クラスへようこそ" src="https://dict.youdao.com/dictvoice?audio=こんにちは～日本語クラスへようこそ&le=jp" autoplay onprogress="
+          bgStyle = document.getElementById('slider').style;
+          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';"/>
 
-            <点击屏幕可进入下一页>
+    - 文本: |
 
-            <img src="https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png" width="300px" height="300px" align="middle">
+       ##角色：学生（<ruby><rb>がくせい</rb><rt>ga ku se i</rt></ruby>）
 
-      - 文本: |
-            ##日语和汉语有什么关系？
-            <h2><div><strong>
+       <div>
+        <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
+        <div style="
+        background-color: #ffffff!important;
+        padding: 14px;border-left: 6px solid #ccc!important;
+        border-color: #2196F3!important;"> 你好你好~初来乍到，请多多指教~
+       <p><strong>
+            <ruby><rb>はじめまして</rb><rt>ha ji me ma shi te</rt></ruby>
+            、
+            <ruby><rb>どうぞ</rb><rt>do u zo</rt></ruby>
+            <ruby><rb>よろしく</rb><rt>yo ro shi ku</rt></ruby>
+            <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
+            <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
+          </strong></p></div>
+          <audio autoplay id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
+            onprogress="こんにちは_日本語クラスへようこそ.pause()"/>
+       </div>
+
+    - 文本: |
+       ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+
+       <div>
+       <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+       <div style="
+        padding:14px; 
+        border-color: #2196F3;
+        border-width: 6px; 
+        background-color: white; 
+        border-radius: 50px!important;"> 
+        知道日语和汉语的联系么？
+        <p><strong>
             <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
             <ruby><rb>と</rb><rt>to</rt></ruby>
-            <ruby><rb>中国語</rb><rt>chuu goku　go</rt></ruby>
-            <ruby><rb>は</rb><rt>wa</rt></ruby>
+            <ruby><rb>中国語</rb><rt>chuu goku go</rt></ruby>
+            <ruby><rb>　は　</rb><rt>　wa　</rt></ruby>
             <ruby><rb>どんな</rb><rt>do n na</rt></ruby>
             <ruby><rb>関係</rb><rt>kan kei</rt></ruby>
-            <ruby><rb>が</rb><rt>ga</rt></ruby>
-            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>
-            </strong>
-            </div></h2>
+            <ruby><rb>が　</rb><rt>ga　</rt></ruby>
+            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>？
+          </strong></p>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" controls/>
+          <audio id="日本語と中国語" src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" autoplay onprogress="
+          初めまして.pause();
+          bgStyle = document.getElementById('slider').style;
+          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';"/>
+       </div>
 
-            <点击屏幕可进入下一页>
+    - 文本: |
+        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
 
-     
-      - 文本: |
-            ## 50音假名该怎么记忆？
+        <div>
+        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+        <div style="
+          padding:14px; 
+          border-color: #2196F3;
+          border-width: 6px; 
+          background-color: white; 
+          border-radius: 50px!important;"> 
+          50音假名该怎么记忆？
+          <p><strong>
+              <ruby><rb>仮名</rb><rt>ka na</rt></ruby>
+              <ruby><rb>は</rb><rt>wa</rt></ruby>
+              <ruby><rb>どう</rb><rt>do u</rt></ruby>
+              <ruby><rb>覚えた</rb><rt>obo e ta</rt></ruby>
+              <ruby><rb>ほう</rb><rt>ho u</rt></ruby>
+              <ruby><rb>が</rb><rt>ga</rt></ruby>
+              <ruby><rb>いい</rb><rt>i i</rt></ruby>
+              ？
+          </strong></p>
+        </div>
+          <audio id="仮名覚え" src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" autoplay onprogress="日本語と中国語.pause();"/>
+        </div>
             
-            <h2><div><strong>
-            <ruby><rb>仮名</rb><rt>ka na</rt></ruby>
-            <ruby><rb>は</rb><rt>wa</rt></ruby>
-            <ruby><rb>どう</rb><rt>do u</rt></ruby>
-            <ruby><rb>覚えた</rb><rt>obo e ta</rt></ruby>
-            <ruby><rb>ほう</rb><rt>ho u</rt></ruby>
-            <ruby><rb>が</rb><rt>ga</rt></ruby>
-            <ruby><rb>いい</rb><rt>i i</rt></ruby>
-            ？
-            </strong>
-            </div></h2>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" controls/>
 
-            <点击屏幕可进入下一页>
-      
-      - 文本: |
-            ## 我们该怎么学日语？
-            
-            <h2><div><strong>
+    - 文本: |
+        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+
+        <div>
+        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+        <div style="
+          padding:14px; 
+          border-color: #2196F3;
+          border-width: 6px; 
+          background-color: white; 
+          border-radius: 50px!important;"> 
+          我们该怎么学日语？
+          <p><strong>
             <ruby><rb>どうやって</rb><rt>do u ya t te</rt></ruby>
             <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
             <ruby><rb>を</rb><rt>wo</rt></ruby>
@@ -73,31 +134,31 @@ $schema: Slideshow
             <ruby><rb>いい</rb><rt>i i</rt></ruby>
             <ruby><rb>ですか</rb><rt>de su ka</rt></ruby>
             ？
-            </strong>
-            </div></h2>
+          </strong></p>
+          </div>
+            <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="仮名覚え.pause();"/>
+          </div>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" controls/>
+    - 文本: |
+        ##点击这里
+        ##跟我一起了解吧！
+        ##　　
 
-            <点击屏幕可进入下一页>
-
-      - 文本: 
-            |
-            ##现在就开始了解吧~💃
-            
-            <h2><div><strong>
+       
+        <img style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" />
+        <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
+          <strong>
             <ruby><rb>今</rb><rt>i ma</rt></ruby>
             、
             <ruby><rb>始め</rb><rt>haji me</rt></ruby>
             <ruby><rb>ましょう</rb><rt>ma sho u</rt></ruby>
-            </strong>
+          </strong>
             ～
-            </div></h2>   
+        </div>
 
-            <audio src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" controls/>
-
-            <点击屏幕可进入主课堂>
+        <audio autoplay src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" autoplay onprogress="どうやって.pause();"/>
             
 
 
             
-      - 调用: 02主课堂
+    - 调用: 02主课堂
