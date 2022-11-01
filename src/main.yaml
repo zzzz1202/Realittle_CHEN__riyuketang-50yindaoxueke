@@ -170,7 +170,7 @@ $schema: Slideshow
         いま_始めましょう.play();
         どうやって.pause();
         bgStyle = document.getElementById('slider').style;
-        bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/2WmIbscobpvwbSO0EKh0q.webp.gif) no-repeat center center'; "/>
+        bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/5ztCGD5oGAln8ORcMH72H.webp.gif) no-repeat center center'; "/>
             
             
     - 调用: 02主课堂
