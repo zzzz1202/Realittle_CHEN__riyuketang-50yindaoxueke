@@ -120,10 +120,9 @@ $schema: Slideshow
 
 
     - 文本: |
-        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+        ##角色：林菠萝
 
         <div>
-        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
         <div style="
           padding:14px; 
           border-color: #2196F3;
@@ -142,19 +141,19 @@ $schema: Slideshow
             ？
           </strong></p>
           </div>
-            <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="
+          
+           <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="
             どうやって.play();
-            仮名覚え.pause();"/>
+            仮名覚え.pause();"/> 
           </div>
+          <img src="https://static.cleword.cn/uploads/e582cfb7/4XyE8zVz_D021FdGxQGde.webp.png" height="100%" width="100%" />
 
     - 文本: |
-        ##点击这里
-        ##跟我一起了解吧！
-        ##　　
 
-       
-        <img style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" />
+        <div>
+        <img src="https://static.cleword.cn/uploads/e582cfb7/mfPrIDVCLXS1qdoaNLqdu.webp.gif" height="100%" width="125%"/>
         <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
+          <h3>点击这里，跟我一起了解吧！</h3>
           <strong>
             <ruby><rb>今</rb><rt>i ma</rt></ruby>
             、
@@ -163,12 +162,13 @@ $schema: Slideshow
           </strong>
             ～
         </div>
+        </div>
 
         <audio id="いま_始めましょう" src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" autoplay onprogress="
         いま_始めましょう.play();
-        どうやって.pause();"/>
+        どうやって.pause();
+        bgStyle = document.getElementById('slider').style;
+        bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/2WmIbscobpvwbSO0EKh0q.webp.gif) no-repeat center center'; "/>
             
-
-
             
     - 调用: 02主课堂
