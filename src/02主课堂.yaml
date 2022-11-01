@@ -50,7 +50,7 @@ $schema: Dialog
         - |
           <audio id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
           bgStyle = document.getElementById('dialog-scroller').style;
-          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';
+          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';
           "/>
         
           大家好！我是若木娘~欢迎来到若木AI交互课程！
