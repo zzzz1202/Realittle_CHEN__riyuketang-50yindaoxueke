@@ -55,7 +55,7 @@ $schema: Dialog
         
           大家好！我是若木娘~欢迎来到若木AI交互课程！
 
-          <strong><div onclick="皆さん_こんにちは.play()"><u>皆さん、こんにちは～</u></div></strong></button>
+          <strong onclick="皆さん_こんにちは.play()"><u>皆さん、こんにちは～</u></strong>　🔊
 
           ```PS：点击有下划线的日文，可收听其音频（下同）```
 
@@ -207,14 +207,20 @@ $schema: Dialog
         谁: 若木娘
         说:
         - 嘿嘿，是不是有种感觉：冥冥之中有点熟悉，但又不是很熟悉~
-        - 那么，我就来介绍一下——日语就是【汉字】和【假名】混合书写的语言      
         - |
-          刚刚你提到看不懂的画符，就是【假名】，在日语中读作【<u onclick="仮名.play()">仮名（かな）</u>】
-          <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=仮名&le=jap&type=2"/>
-
-        - |
-          而【汉字】在日语中，读作【<u onclick="漢字.play()">漢字（かんじ）</u>】
-          <audio id="漢字" src="https://dict.youdao.com/dictvoice?audio=漢字&le=jap&type=2"/>  
+          那么，我就来介绍一下——日语就是【假名】和【汉字】混合书写的语言
+          - ***点击上述2个名词，可展开解释噢👆***
+        名词解释:
+          - 名词: 【汉字】
+            解释: |
+              【汉字】在日语中，读作【<u onclick="漢字.play()">漢字（<ruby><rb>かんじ</rb><rt>kan ji</rt></ruby>）</u>】🔊
+              <audio id="漢字" src="https://dict.youdao.com/dictvoice?audio=漢字&le=jap&type=2"/>
+              
+          - 名词: 【假名】
+            解释: |
+              刚刚你提到看不懂的画符，就是【假名】，在日语中读作【<u onclick="仮名.play()">仮名（<ruby><rb>かな</rb><rt>ka na</rt></ruby>）</u>】🔊
+              <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=仮名&le=jap&type=2"/> 
+                
 
     - 发言:
         谁: 我
@@ -252,7 +258,7 @@ $schema: Dialog
 
           <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
         
-        - 在这句话中，【日本語】读作【にほんご】，【上手】读作【じょうず】
+        - 在这句话中，【日本語】读作【<ruby><rb>にほんご</rb><rt>ni ho n go</rt></ruby>】，【上手】读作【<ruby><rb>じょうず</rb><rt>　jo　u zu</rt></ruby>】
 
         - |
           <audio id="言語" src="https://dict.youdao.com/dictvoice?audio=言語&le=jap&type=2"/>
@@ -296,7 +302,7 @@ $schema: Dialog
           <audio id="じょう" src="https://dict.youdao.com/dictvoice?audio=じょう&le=jap&type=2">
           <audio id="ご" src="https://dict.youdao.com/dictvoice?audio=ご&le=jap&type=2">          
 
-          那是不是说，汉字【上】在日语里就读成【<u onclick="じょう.play()">じょう</u>】，【語】就读成【<u onclick="ご.play()">ご</u>】呢？
+          那是不是说，汉字【上】在日语里就读成【<u onclick="じょう.play()"><ruby><rb>じょう</rb><rt>jo u</rt></ruby></u>】，【語】就读成【<u onclick="ご.play()"><ruby><rb>ご</rb><rt>go</rt></ruby></u>】呢？
 
     - 发言:
         谁: 若木娘
