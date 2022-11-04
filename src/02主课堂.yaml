@@ -211,7 +211,7 @@ $schema: Dialog
           那么，我就来介绍一下——日语就是【假名】和【汉字】混合书写的语言
           ***（点击上述名词可展开解释👆***
           <audio id="漢字" src="https://dict.youdao.com/dictvoice?audio=漢字&le=jap&type=2"/>
-          <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=仮名&le=jap&type=2"/>
+          <audio id="仮名" src="https://dict.youdao.com/dictvoice?audio=かな&le=jap&type=2"/>
 
         名词解释:
           - 名词: 【汉字】
